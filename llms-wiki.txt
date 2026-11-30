@@ -271,7 +271,7 @@ URL: https://navibeat.app/wiki/import-listening-history
 Where: Settings > Server & Library > Import Listening History
 Platforms: iPhone, iPad, Mac
 Status: In beta: in the TestFlight beta now, coming to the App Store with 1.5.12.
-Brings your plays, liked songs and playlists from Spotify or Last.fm, and your plays from YouTube Music, into your Navidrome, so Home and your mixes know what you listen to from the first day. What it does. Spotify: choose the ZIP from Spotify's Download your data page, or the JSON files inside it. Account data (the past year) and Extended streaming history (your whole account) both work; when both are there, Extended is used. How to get the file, next to the Spotify row, lists the steps and opens Account Privacy. YouTube Music: choose the ZIP from Google Takeout, or the watch-history.json inside it. How to get the file lists the steps: in Takeout tick only YouTube and YouTube Music, keep only history, and set History to JSON, because the default HTML cannot be read. Only YouTube Music songs are imported; plain YouTube videos, and YouTube Music likes and playlists, are left out. The export has no play length, so every song in it counts as one play. Last.fm: when Last.fm is connected, Read History reads your scrobbles and loved tracks. Each play keeps its original date. Spotify and Last.fm plays shorter than 30 seconds, podcasts and episodes are left out. Before adding anything you see how many plays matched your library, and a list of the songs that are not in it. Plays go in through a player of their own whose forwarding to Last.fm and ListenBrainz is turned off first, so nothing is scrobbled twice. That needs a Navidrome server and a password sign-in; without them, liked songs and playlists still import. Liked songs are starred on your server. With Sync favorites with Last.fm on, they also become loved on Last.fm, like any song you star. Running an import again adds only plays that are new. A playlist that already exists is never changed; the new one gets a number after its name. Not on Apple TV or Apple Watch, which have no file picker. The plays reach them through your server. How to change it. Open Settings. Tap Server & Library. Find Import Listening History and change it.
+Brings your plays, liked songs and playlists from Spotify or Last.fm, and your plays from YouTube Music, into your Navidrome, so Home and your mixes know what you listen to from the first day. What it does. Spotify: choose the ZIP from Spotify's Download your data page, or the JSON files inside it. Account data (the past year) and Extended streaming history (your whole account) both work; when both are there, Extended is used. How to get the file, next to the Spotify row, lists the steps and opens Account Privacy. YouTube Music: choose the ZIP from Google Takeout, or the watch-history.json inside it. How to get the file lists the steps: in Takeout tick only YouTube and YouTube Music, keep only history, and set History to JSON, because the default HTML cannot be read. Only YouTube Music songs are imported; plain YouTube videos, and YouTube Music likes and playlists, are left out. The export has no play length, so every song in it counts as one play. Last.fm: when Last.fm is connected, Read History reads your scrobbles and loved tracks. Each play keeps its original date. Spotify and Last.fm plays shorter than 30 seconds, podcasts and episodes are left out. Before adding anything you see how many plays matched your library, and a list of the songs that are not in it. Plays go in through a player of their own whose forwarding to Last.fm and ListenBrainz is turned off first, so nothing is scrobbled twice. That needs a Navidrome server and a password sign-in; without them, liked songs and playlists still import. Liked songs are starred on your server. With Sync favorites with Last.fm on, they also become loved on Last.fm, like any song you star. Running an import again adds only plays that are new. A playlist that already exists is never changed; the new one gets a number after its name. The setup wizard offers it too, on Load your listening history from, the page before the last: each source opens this same screen. Not now moves on, and you can do it later in Settings. Not on Apple TV or Apple Watch, which have no file picker. The plays reach them through your server. How to change it. Open Settings. Tap Server & Library. Find Import Listening History and change it.
 
 ### Pinned Tags
 URL: https://navibeat.app/wiki/pinned-tags-librarydata
@@ -279,7 +279,7 @@ Where: Settings > Server & Library > Pinned Tags
 Platforms: iPhone, iPad
 Status: In beta: in the TestFlight beta now, coming to the App Store with 1.5.12.
 Default: No tag pinned
-Picks which of your Navidrome album tags get their own row in Library, next to Genres. What it does. The list names the custom album tags your server's albums carry, beyond genre and label, such as Platform or Franchise. Each has a switch. A tag you switch on is a row next to Genres in the Library tab on iPhone and in the sidebar on iPad. It lists the tag's values with their album counts, and a value opens its albums. The row shows only when the server is Navidrome and answers its own web API for your sign-in. How to change it. Open Settings. Tap Server & Library. Find Pinned Tags and change it.
+Picks which of your Navidrome album tags get their own row in Library, next to Genres. What it does. The list names the custom album tags your server's albums carry, beyond genre and label, such as Platform or Franchise. Each has a switch. A tag you switch on is a row next to Genres in the Library tab on iPhone and in the sidebar on iPad. It lists the tag's values with their album counts, and a value opens its albums. The row shows only when the server is Navidrome and answers its own web API for your sign-in. How to change it. Open Settings. Tap Server & Library. Find Pinned Tags and change it. Good to know. Navidrome keeps no picture for a genre or a tag value, so NaviBeat takes one from a playlist. Name a public playlist after the tag and the value, like Videojuegos: Zelda, or Genre: Rock for a genre, and that tile shows the playlist's cover. Capitals and accents in the name do not matter. The playlist has to be public, which is also why every account on the server sees the same picture. A public playlist named this way is left out of your playlist lists, Add to Playlist and CarPlay. A private one, or one whose first part is not Genre or one of your album tags, stays a normal playlist.
 
 ## Playback & Audio
 
@@ -967,7 +967,7 @@ Where: Settings > Appearance & Language > Theme & Accent > Pinned Tags
 Platforms: Mac
 Status: In beta: in the TestFlight beta now, coming to the App Store with 1.5.12.
 Default: No tag pinned
-Picks which of your Navidrome album tags get their own row in the Mac sidebar, next to Genres. What it does. The list names the custom album tags your server's albums carry, beyond genre and label, such as Platform or Franchise. Each has a switch. A tag you switch on is a sidebar row next to Genres. Clicking it lists the tag's values with their album counts, and a value opens its albums. The block shows only when the server is Navidrome and answers its own web API for your sign-in. Right-click a pinned row to unpin it. How to change it. Open Settings. Click Appearance & Language. Click Theme & Accent. Find Pinned Tags and change it.
+Picks which of your Navidrome album tags get their own row in the Mac sidebar, next to Genres. What it does. The list names the custom album tags your server's albums carry, beyond genre and label, such as Platform or Franchise. Each has a switch. A tag you switch on is a sidebar row next to Genres. Clicking it lists the tag's values with their album counts, and a value opens its albums. The block shows only when the server is Navidrome and answers its own web API for your sign-in. Right-click a pinned row to unpin it. How to change it. Open Settings. Click Appearance & Language. Click Theme & Accent. Find Pinned Tags and change it. Good to know. Navidrome keeps no picture for a genre or a tag value, so NaviBeat takes one from a playlist. Name a public playlist after the tag and the value, like Videojuegos: Zelda, or Genre: Rock for a genre, and that tile shows the playlist's cover. Capitals and accents in the name do not matter. The playlist has to be public, which is also why every account on the server sees the same picture. A public playlist named this way is left out of your playlist lists, Add to Playlist and CarPlay. A private one, or one whose first part is not Genre or one of your album tags, stays a normal playlist.
 
 ### Show filter button
 URL: https://navibeat.app/wiki/show-filter-button
@@ -1001,8 +1001,8 @@ Shows the format and quality of the playing song on Now Playing, like HI-RES 24/
 ### Player badge style
 URL: https://navibeat.app/wiki/player-badge-style
 Where: Settings > Appearance & Language > Now Playing > Player badge style
-Platforms: iPhone, iPad, Mac
-How much the quality badge on Now Playing says. What it does. Tap the badge on Now Playing to switch between the two styles at any time. How to change it. Open Settings. Tap Appearance & Language. Tap Now Playing. Find Player badge style and change it. Options. OptionWhat it doesDefault. DetailedShows the format and the numbers.Yes. SimpleShows only Lossless or Hi-Res.
+Platforms: iPhone, iPad, Mac, Apple TV
+How much the quality badge on Now Playing says. What it does. Touch and hold the badge on Now Playing (right-click on the Mac) to switch between the two styles, or use the Detailed | Simple switch at the top of the Audio Path panel. A plain tap on the badge opens Audio Path. On Apple TV, pick the style in Settings, Appearance, or with the Detailed | Simple switch at the top of Audio Path on Now Playing. Simple names only Lossless or Hi-Res on the format badge; the second badge, which says what happened to the sound on the way out, stays. How to change it. Open Settings. Tap Appearance & Language. Tap Now Playing. Find Player badge style and change it. Options. OptionWhat it doesDefault. DetailedShows the format and the numbers.Yes. SimpleShows only Lossless or Hi-Res.
 
 ### Bit depth and sample rate for Lossless
 URL: https://navibeat.app/wiki/bit-depth-and-sample-rate-for-lossless
@@ -1066,6 +1066,12 @@ Platforms: iPhone, iPad, Mac, Apple TV
 Default: Off
 On a compilation, shows each song's own single or album cover from Last.fm. What it does. A compilation has one cover for every song. With this on, Now Playing shows the cover of the song's original single or album instead, from Last.fm. How to change it. Open Settings. Tap Appearance & Language. Tap Now Playing. Find Song cover for compilation tracks and change it. Good to know. Needs Last.fm connected.
 
+### My play count from
+URL: https://navibeat.app/wiki/my-play-count-from
+Where: Settings > Appearance & Language > Now Playing > My play count from
+Platforms: iPhone, iPad, Mac, Apple TV
+Picks where the YOU number on Now Playing comes from: Last.fm or your Navidrome server. What it does. Last.fm counts your scrobbles of the song. Navidrome counts the plays your server recorded. The two numbers can differ. The picker shows only while Last.fm is connected. Without Last.fm the number always comes from Navidrome. How to change it. Open Settings. Tap Appearance & Language. Tap Now Playing. Find My play count from and change it. Options. OptionWhat it doesDefault. Last.fmYour scrobble count for the song on Last.fm.Yes. NavidromeThe play count your server keeps for the song. Good to know. A song with no plays in the chosen source shows no pill. NaviBeat does not fill it in from the other source. Show my play count turns the pill off everywhere.
+
 ### Player Buttons
 URL: https://navibeat.app/wiki/player-buttons
 Where: Settings > Appearance & Language > Now Playing > Player Buttons
@@ -1077,6 +1083,13 @@ URL: https://navibeat.app/wiki/carplay-buttons
 Where: Settings > Appearance & Language > Now Playing > CarPlay Buttons
 Platforms: iPhone, iPad
 Choose and order the buttons on the CarPlay Now Playing screen. What it does. CarPlay has room for a few buttons next to the playback controls. Pick which ones it shows and in what order. How to change it. Open Settings. Tap Appearance & Language. Tap Now Playing. Find CarPlay Buttons and change it.
+
+### Badges under the progress bar
+URL: https://navibeat.app/wiki/badges-under-the-progress-bar
+Where: Settings > Appearance & Language > Now Playing > Badges under the progress bar
+Platforms: iPhone
+Default: Off
+Moves the quality badge and the play counts on Now Playing from above the progress bar to the row under it. What it does. On, the upright Now Playing screen shows the quality badge, the listener count and your own play count between the two times under the progress bar, the way the landscape screen shows them. No empty row is left above the progress bar. When the row is too narrow, your own play count goes first, then the listener count. The quality badge stays. Off, the badge and the counts stay above the progress bar. How to change it. Open Settings. Tap Appearance & Language. Tap Now Playing. Find Badges under the progress bar and change it.
 
 ### Active-line style
 URL: https://navibeat.app/wiki/active-line-style
@@ -1148,8 +1161,9 @@ Shows how many people listen to the song worldwide, under the song on Now Playin
 ### Show my play count
 URL: https://navibeat.app/wiki/show-my-play-count
 Where: Settings > Scrobbling & Stats > Show my play count
-Platforms: iPhone, iPad, Mac
-Shows how many times you played the song, next to the listener count. How to change it. Open Settings. Tap Scrobbling & Stats. Find Show my play count and change it.
+Platforms: iPhone, iPad, Mac, Apple TV
+Default: On
+Shows how many times you played the song on Now Playing, as a small YOU pill. What it does. The number comes from your Navidrome server, which counts every song you play. With Last.fm connected you can pick Last.fm instead, under My play count from. A song you have never played shows no pill. How to change it. Open Settings. Tap Scrobbling & Stats. Find Show my play count and change it. Good to know. The same switch is in the Now Playing settings, so you can reach it without Last.fm connected.
 
 ### Similar Tracks on Now Playing
 URL: https://navibeat.app/wiki/similar-tracks-on-now-playing
@@ -1436,6 +1450,14 @@ Where: Settings > About > What's New & Tips
 Platforms: iPhone, iPad, Mac
 What changed in recent versions, and tips for features you may have missed. How to change it. Open Settings. Tap About. Find What's New & Tips and change it.
 
+### Show What's New after an update
+URL: https://navibeat.app/wiki/show-what-s-new-after-an-update
+Where: Settings > About > Show What's New after an update
+Platforms: iPhone, Mac, Apple TV
+Status: In beta: in the TestFlight beta now, coming to the App Store with 1.5.12.
+Default: On
+Opens What's New on its own the first time NaviBeat starts after an update. What it does. Turn it off and What's New stays closed after updates. Settings, What's New & Tips still opens it whenever you want. While CarPlay is connected, What's New never opens on its own. It waits until you next open NaviBeat on the phone without CarPlay. The switch follows your Apple Account through Sync Settings, and it is in the file Export Settings writes. How to change it. Open Settings. Tap About. Find Show What's New after an update and change it.
+
 ### Acknowledgements
 URL: https://navibeat.app/wiki/acknowledgements
 Where: Settings > About > Acknowledgements
@@ -1458,7 +1480,7 @@ What NaviBeat does with your data: it talks only to your own server. What it doe
 URL: https://navibeat.app/wiki/run-setup-again
 Where: Settings > About > Run Setup Again
 Platforms: iPhone, iPad, Mac, Apple TV
-Opens the setup wizard again, to go through the main choices one by one. How to change it. Open Settings. Tap About. Find Run Setup Again and change it.
+Opens the setup wizard again, to go through the main choices one by one. What it does. On iPhone, iPad and Mac the page before the last is Load your listening history from: Spotify, YouTube Music and Last.fm each open Import Listening History. Not now moves on. Apple TV has no import, so its wizard has no such page. How to change it. Open Settings. Tap About. Find Run Setup Again and change it.
 
 ### Export Settings…
 URL: https://navibeat.app/wiki/export-settings
