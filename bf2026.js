@@ -22,7 +22,7 @@
    4. on android.html and windows.html, the price block, and the Windows checkout links. */
 (function () {
   var START = Date.UTC(2026, 10, 27, 8, 0, 0); // Nov 27 00:00 Pacific
-  var END = Date.UTC(2026, 11, 2, 8, 0, 0);    // Dec 2 00:00 Pacific, the old price is back
+  var END = Date.UTC(2026, 10, 30, 22, 59, 0); // Nov 30 23:59 Belgrade: Nenad ended the sale a day early (2026-11-30)
   var STORE = 'https://apps.apple.com/app/navibeat/id6763518834?pt=128824034&ct=site-bf2026&mt=8';
   var PLAY = 'https://play.google.com/store/apps/details?id=app.navibeat.android';
   var CODE = 'BLACKFRIDAY50';
@@ -55,17 +55,17 @@
     if (page === 'android') {
       msg = live
         ? 'NaviBeat for Android, <s>$5.99</s> <strong>$3.99</strong> on Google Play. Ends in <span class="bf-ribbon__clock" data-bf-short></span>'
-        : 'NaviBeat for Android drops to <strong>$3.99</strong> on Google Play on November 27, through December 1.';
+        : 'NaviBeat for Android drops to <strong>$3.99</strong> on Google Play on November 27, through November 30.';
       ctaHref = PLAY; ctaText = live ? 'Get it for $3.99' : 'See it on Google Play';
     } else if (page === 'windows') {
       msg = live
         ? 'NaviBeat for Windows, <s>$9.99</s> <strong>$4.99</strong> with code <strong>' + CODE + '</strong>. Ends in <span class="bf-ribbon__clock" data-bf-short></span>'
-        : 'NaviBeat for Windows is <strong>50% off</strong> with code <strong>' + CODE + '</strong>, November 27 through December 1.';
+        : 'NaviBeat for Windows is <strong>50% off</strong> with code <strong>' + CODE + '</strong>, November 27 through November 30.';
       ctaHref = Date.now() >= WIN_START ? WIN_CHECKOUT : '#buy'; ctaText = live ? 'Buy for $4.99' : 'See the price';
     } else {
       msg = live
         ? 'Apple and Android <s>$5.99</s> <strong>$3.99</strong>, Windows <strong>50% off</strong> with code <strong>' + CODE + '</strong>. Ends in <span class="bf-ribbon__clock" data-bf-short></span>'
-        : 'November 27 to December 1: Apple and Android drop to <strong>$3.99</strong>, Windows is <strong>50% off</strong> with code <strong>' + CODE + '</strong>.';
+        : 'November 27 to November 30: Apple and Android drop to <strong>$3.99</strong>, Windows is <strong>50% off</strong> with code <strong>' + CODE + '</strong>.';
       // Not Apple only: send people to the price list, which has all four platforms.
       ctaHref = (/^\/(index(\.html)?)?$/.test(path) ? '' : '/') + '#buy'; ctaText = 'See all prices';
     }
@@ -86,7 +86,7 @@
   var track = deck && deck.querySelector('.herodeck__track');
   var dotsNav = deck && deck.querySelector('.herodeck__nav');
   if (track && dotsNav && !deck.querySelector('.bf-slide')) {
-    var eyebrow = live ? 'Black Friday sale &middot; on now' : 'Black Friday &middot; November 27 to December 1';
+    var eyebrow = live ? 'Black Friday sale &middot; on now' : 'Black Friday &middot; November 27 to November 30';
     var heading = 'Black Friday.<span>Up to 50% off.</span>';
     var slide = el('article', 'herodeck__slide');
     slide.setAttribute('aria-roledescription', 'slide');
@@ -103,7 +103,7 @@
       +   '<h2 class="bf-slide__h">' + heading + '</h2>'
       +   '<p class="bf-slide__p"><strong>Apple</strong> and <strong>Android</strong> drop from $5.99 to <strong>$3.99</strong>. '
       +     '<strong>Windows</strong> is <strong>$4.99</strong> instead of $9.99 with code <code class="bf-code">' + CODE + '</code>. '
-      +     'Pay once, keep it. The sale runs through December 1.</p>'
+      +     'Pay once, keep it. The sale runs through November 30.</p>'
       +   '<div class="bf-clock" aria-live="off">'
       +     '<p class="bf-clock__label" data-bf-label>' + (live ? 'Sale ends in' : 'Sale starts in') + '</p>'
       +     '<div class="bf-clock__cell"><span class="bf-clock__num" data-bf="d">0</span><span class="bf-clock__unit">days</span></div>'
@@ -169,10 +169,10 @@
       var label = idx ? idx.textContent : '';
       if (/^\s*Apple/.test(label)) {
         if (h3 && live) strike(h3, '$5.99', '$3.99', ' once');
-        note(card, live ? 'Black Friday, through Dec 1' : 'Black Friday: $3.99 from Nov 27');
+        note(card, live ? 'Black Friday, through Nov 30' : 'Black Friday: $3.99 from Nov 27');
       } else if (/^\s*Android/.test(label)) {
         if (h3 && live) strike(h3, '$5.99', '$3.99', ' once');
-        note(card, live ? 'Black Friday on Google Play, through Dec 1' : 'Black Friday: $3.99 from Nov 27');
+        note(card, live ? 'Black Friday on Google Play, through Nov 30' : 'Black Friday: $3.99 from Nov 27');
       } else if (/^\s*Windows/.test(label)) {
         if (h3 && live) strike(h3, '$9.99', '$4.99', ' once');
         note(card, (live ? 'Code ' : 'From Nov 27, code ') + CODE + ', 50% off');
@@ -186,7 +186,7 @@
       if (live) { num.classList.add('bf-price-big'); num.textContent = '$3.99'; }
       var sub = buy.querySelector('.price__sub');
       if (sub && !buy.querySelector('.bf-price-note')) sub.insertAdjacentElement('beforebegin', el('span', 'bf-price-note',
-        live ? 'Black Friday, was $5.99, through Dec 1' : 'Black Friday: $3.99 on Google Play, Nov 27 to Dec 1'));
+        live ? 'Black Friday, was $5.99, through Nov 30' : 'Black Friday: $3.99 on Google Play, Nov 27 to Dec 1'));
     } else if (num && page === 'windows') {
       if (live) {
         num.classList.add('bf-price-big'); num.textContent = '$4.99';
