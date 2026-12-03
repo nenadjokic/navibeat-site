@@ -37,6 +37,10 @@
   Cache-Control: public, max-age=300, stale-while-revalidate=86400
 /compare
   Cache-Control: public, max-age=300, stale-while-revalidate=86400
+# Review copy of /compare for an app author. Not linked, not in the sitemap.
+/compare-preview
+  Cache-Control: public, max-age=300, stale-while-revalidate=86400
+  X-Robots-Tag: noindex, nofollow
 /features
   Cache-Control: public, max-age=300, stale-while-revalidate=86400
 /ipad
