@@ -2,15 +2,15 @@
  "file": "share-settings.webp",
  "width": 760,
  "height": 1651,
- "alt": "NaviBeat on iPhone, Settings > About > Share Settings, with Share Settings marked",
- "caption": "iPhone, Settings > About > Share Settings.",
+ "alt": "NaviBeat on iPhone, Settings > About > Share settings, with Share settings marked",
+ "caption": "iPhone, Settings > About > Share settings.",
  "marks": [
   {
    "x": 3.18,
    "y": 21.16,
    "w": 93.64,
    "h": 6.69,
-   "label": "Share Settings",
+   "label": "Share settings",
    "text": "Shares your NaviBeat settings with someone else as a link or a QR code."
   }
  ],

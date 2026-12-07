@@ -2,15 +2,15 @@
  "file": "show-play-counts.webp",
  "width": 760,
  "height": 1651,
- "alt": "NaviBeat on iPhone, Settings > Appearance & Language > Artists & Albums > Show Play Counts, with Show Play Counts marked",
- "caption": "iPhone, Settings > Appearance & Language > Artists & Albums > Show Play Counts.",
+ "alt": "NaviBeat on iPhone, Settings > Appearance & language > Artists & albums > Show play counts, with Show play counts marked",
+ "caption": "iPhone, Settings > Appearance & language > Artists & albums > Show play counts.",
  "marks": [
   {
    "x": 3.18,
    "y": 48.36,
    "w": 93.64,
    "h": 6.69,
-   "label": "Show Play Counts",
+   "label": "Show play counts",
    "text": "Shows how many times you played each song, on song rows."
   }
  ],

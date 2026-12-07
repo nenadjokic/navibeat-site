@@ -2,15 +2,15 @@
  "file": "show-top-songs-on-artist-pages.webp",
  "width": 760,
  "height": 1651,
- "alt": "NaviBeat on iPhone, Settings > Appearance & Language > Artists & Albums > Show Top Songs on Artist Pages, with Show Top Songs on Artist Pages marked",
- "caption": "iPhone, Settings > Appearance & Language > Artists & Albums > Show Top Songs on Artist Pages.",
+ "alt": "NaviBeat on iPhone, Settings > Appearance & language > Artists & albums > Show top songs on artist pages, with Show top songs on artist pages marked",
+ "caption": "iPhone, Settings > Appearance & language > Artists & albums > Show top songs on artist pages.",
  "marks": [
   {
    "x": 3.18,
    "y": 48.36,
    "w": 93.64,
    "h": 6.69,
-   "label": "Show Top Songs on Artist Pages",
+   "label": "Show top songs on artist pages",
    "text": "Shows the artist's top songs on their artist page."
   }
  ],

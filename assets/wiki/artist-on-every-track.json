@@ -2,15 +2,15 @@
  "file": "artist-on-every-track.webp",
  "width": 760,
  "height": 1651,
- "alt": "NaviBeat on iPhone, Settings > Appearance & Language > Artists & Albums > Artist On Every Track, with Artist On Every Track marked",
- "caption": "iPhone, Settings > Appearance & Language > Artists & Albums > Artist On Every Track.",
+ "alt": "NaviBeat on iPhone, Settings > Appearance & language > Artists & albums > Artist on every track, with Artist on every track marked",
+ "caption": "iPhone, Settings > Appearance & language > Artists & albums > Artist on every track.",
  "marks": [
   {
    "x": 3.18,
    "y": 21.16,
    "w": 93.64,
    "h": 6.69,
-   "label": "Artist On Every Track",
+   "label": "Artist on every track",
    "text": "Shows the artist under every song, even when it only repeats the album artist."
   }
  ],
