@@ -15,11 +15,11 @@ Sign NaviBeat in to your Navidrome or any OpenSubsonic server, at home and away.
 ### Offline and downloads
 URL: https://navibeat.app/wiki/guide-offline-and-downloads
 Download music, keep your whole library on the device, and know what plays without a network.
-- Download albums and playlists: Use the Download button on an album or playlist, or the long-press menu on a song. The files are saved at your Download quality. Offline downloads in Settings shows how many songs you have and the space they take.
+- Download albums and playlists: Use the Download button on an album or playlist, or the long-press menu on a song. The files are saved at your Download quality. Offline downloads in Settings shows how many songs you have and the space they take. A downloaded playlist also puts the albums of its songs under Downloads > Albums, often with only one or two songs each. To hide them, open the Albums tab of Downloads, tap the ... button and turn on Hide Albums from Playlists. It is off by default. The songs stay downloaded and stay under All and Playlists. CarPlay follows the same switch. An album counts as coming from a playlist when every downloaded song of it is in a downloaded playlist. So an album you downloaded yourself is hidden too, if all its songs are also in a downloaded playlist.
 - Keep your whole library here: Turn on Download my music under Offline library. New albums download on their own, only on Wi-Fi if you want, and it stops before your device gets too full. Nothing is ever deleted by it.
 - Playing without a network: Prefer downloaded music plays your downloaded copy even when you are online. Offline Mode shows only downloaded music and pauses streaming. In the car, Offline Mode while in CarPlay can switch it on for you.
 - Weak signal on the road: On cellular, Songs kept ready downloads the next songs while one plays, so the music keeps going through a dead spot. Keep streamed songs stores what you stream, so the next play comes from the device.
-- Apple Watch: Songs you send to the watch use Watch audio quality. Show downloaded only on Apple Watch keeps the watch Library to what is on it, for runs and flights.
+- Apple Watch: Songs you send to the watch use Watch audio quality. Show downloaded only on Apple Watch keeps the watch Library to what is on it, for runs and flights. Sending and syncing playlists, the download limit and Continue are in the Apple Watch guide.
 
 ### Made for You and Discover
 URL: https://navibeat.app/wiki/guide-made-for-you
@@ -33,7 +33,7 @@ Mixes built from your own library, your Last.fm history and ListenBrainz.
 URL: https://navibeat.app/wiki/guide-carplay
 Set up what the car shows, which buttons it has, and what happens when it connects.
 - Where it starts: Opens to picks the first screen when your car connects: Home, your favorites, artists, albums or downloads. Customize CarPlay Home chooses the shelves and their order, separately from your phone.
-- Buttons: CarPlay Buttons picks the buttons next to the playback controls. For audiobooks and podcasts, turn on Jump buttons and Use them on the Lock Screen, and the car gets skip back and skip forward.
+- Buttons: CarPlay Buttons picks the buttons next to the playback controls. For audiobooks and podcasts, turn on Jump buttons and Use them on the Lock Screen, and the car gets skip back and skip forward. Instant Mix is one of the buttons you can add there. One tap starts a mix from the song that is playing. The song keeps playing and the mix replaces what was up next.
 - When the car connects: Some cars start the last music app by themselves. Never start playing when the car connects stops that. Offline Mode while in CarPlay switches to downloaded music for the drive. Pause during navigation prompts pauses the music while Maps speaks and resumes a couple of seconds back.
 
 ### Handoff and Connect
@@ -51,6 +51,31 @@ Copy music from your server to a Rockbox player, from your Mac.
 - What it does: Connect a Rockbox player to your Mac, and NaviSyncRock copies albums and playlists to it. Songs are converted to a format the player plays, and covers are sized for its screen.
 - Getting it: NaviSyncRock is an in-app purchase on the Mac. Restore Purchases brings it back on a new Mac.
 - More: The full story, supported players and themes are on the Rockbox page.
+
+### Apple Watch
+URL: https://navibeat.app/wiki/guide-apple-watch
+Send music to your watch, keep a playlist in sync, set how much space it may use, and continue where you stopped.
+- Send a playlist to the watch: On the iPhone, open the playlist. Tap the ... button at the top. Tap Send Playlist to Watch. The two watch actions show only when a watch is paired. Songs that are already on the watch are not sent again. Songs are sent in the format set under Watch audio quality.
+- Keep a playlist in sync: Sync Playlist with Watch is in the same menu. It sends the songs the watch does not have yet, then the watch removes the songs that left the playlist. It removes only songs that came to the watch with that playlist. A song you sent by itself or with an album stays. So does a song another playlist on the watch still has, and the song that is playing. An empty playlist has no Sync action.
+- Storage and the download limit: On the watch, open Settings in NaviBeat and find Storage. Tap Download limit and pick a size. Every watch offers 2, 4 and 8 GB, and 2 GB is the default. A watch with 32 GB of storage also offers 16 GB, and a watch with 64 GB offers 32 GB as well. A song that would take the downloads over the limit is not saved.
+- Continue where you stopped: The watch remembers the queue it last played, the song and the position. When nothing is playing on the watch or on the iPhone it controls, the start screen shows Continue with the song and artist under it. Tap it and the queue starts again at that song and position. The queue is kept on the watch, so Continue also works with no phone and no network when the songs are downloaded. A song that had less than 5 seconds left starts from its beginning. The row goes away when the queue has played to its end and when you sign out. It keeps up to 200 songs of a long queue.
+
+### Playlists, songs and selection
+URL: https://navibeat.app/wiki/guide-playlists-and-songs
+Show playlists as a list, find the songs you skip, play a selection next and share a link.
+- Playlists as a list: Open Playlists. Open the sort menu at the top (the two arrows). Choose Show as List. Show as Grid in the same menu brings the grid back. A list row shows a long playlist name on up to three lines. The grid is the default. On iPhone, iPad and Mac.
+- Find the songs you skip: In Songs, open the sort menu and choose Most Skipped. The songs you skipped most come first, each with a line like Skipped 7 times. Songs with the same count, and the ones you never skipped, are in order of title. A skip is counted when you press Next in the first 30 seconds of a song, or in its first half when the song is shorter than a minute. The counts are kept on this device only. Only the Songs list has this sort, on iPhone, iPad, Mac and Apple TV.
+- Select songs and play them next: In Select mode on an album, a playlist or an artist's song list, the Select bar has Play Next. It puts the songs you picked right after the one that is playing, in the order of the list. On iPhone and iPad the Songs list has Select too: open the ... menu and tap Select. On an iPhone, a playlist you can edit already has four buttons on that bar, so Play Next is not added there. A wide iPad screen and the Mac have room for it.
+- Share a link: Open a playlist's ... menu. Copy Share Link copies a public link that your server makes. Share Link… hands the same link to the system share sheet, so you can send it with any app. Share Link… is next to Copy Share Link everywhere that has one. Both are hidden when sharing is turned off on your server. On iPhone, iPad and Mac.
+- Classical works: On an album that groups works, long-press a work's heading (right-click on the Mac) for Play Work, Play Work Next, Add Work to Queue and Add Work to Playlist.
+- Rate from the iPad player bar: With Show star ratings on, the iPad player bar shows the stars of the playing song when the bar is wide enough. Tap a star to rate it.
+
+### Shortcuts
+URL: https://navibeat.app/wiki/guide-shortcuts
+The NaviBeat actions in the Shortcuts app, and how to play an album by its name.
+- The actions: In the Shortcuts app, add an action and search for NaviBeat. For playback there are Play or Pause, Pause, Resume, Next Track and Previous Track. To start music there are Play Playlist, Play Album, Play Artist, Play Song, Play Radio Station, Play Media, Play Favorites and Shuffle Library. Play Playlist, Play Album and Play Artist each have a Shuffle switch. The rest are Favorite Current Track, Get Current Track, Set Offline Mode, Switch Server, Turn On AutoMix, Turn Off AutoMix and Toggle AutoMix.
+- Play by name: Play Album, Play Artist, Play Song and Play Radio Station each take one you pick from the list, a name you type, or a Text variable from an earlier step of the shortcut. When the text is exactly a name, NaviBeat answers with that one alone. Capital letters and accents do not count. Otherwise it answers with the ones whose name starts with the text, then the ones that contain it. Play Media takes any text: an artist, album, song, playlist or radio station.
+- Start music when headphones connect: A Bluetooth automation with the Resume action starts NaviBeat when your headphones or speaker connect. The steps are under Resume with Shortcuts.
 
 ## Server & library
 
@@ -126,7 +151,7 @@ URL: https://navibeat.app/wiki/sync-credentials-to-your-other-apple-devices
 Where: Settings > Server & library > Sync credentials to your other Apple devices
 Platforms: iPhone, iPad, Mac
 Default: On
-Shares your server login with your other Apple devices through iCloud Keychain. What it does. Sign in once, and your other devices with the same Apple Account can use the same login. How to change it. Open Settings. Tap Server & library. Find Sync credentials to your other Apple devices and change it.
+Shares your server login with your other Apple devices through iCloud Keychain. What it does. Sign in once, and your other devices with the same Apple Account can use the same login. The passwords of your saved servers follow the same switch. How to change it. Open Settings. Tap Server & library. Find Sync credentials to your other Apple devices and change it.
 
 ### Saved Servers
 URL: https://navibeat.app/wiki/saved-servers
@@ -276,15 +301,15 @@ Brings your plays, liked songs and playlists from Spotify or Last.fm, and your p
 ### Pinned Tags
 URL: https://navibeat.app/wiki/pinned-tags-librarydata
 Where: Settings > Server & library > Pinned Tags
-Platforms: iPhone, iPad
+Platforms: iPhone, iPad, Apple TV
 Status: In beta: in the TestFlight beta now, coming to the App Store with 1.5.12.
 Default: No tag pinned
-Picks which of your Navidrome album tags get their own row in Library, next to Genres. What it does. The list names the custom album tags your server's albums carry, beyond genre and label, such as Platform or Franchise. Each has a switch. A tag you switch on is a row next to Genres in the Library tab on iPhone and in the sidebar on iPad. It lists the tag's values with their album counts, and a value opens its albums. The row shows only when the server is Navidrome and answers its own web API for your sign-in. How to change it. Open Settings. Tap Server & library. Find Pinned Tags and change it. Good to know. Navidrome keeps no picture for a genre or a tag value, so NaviBeat takes one from a playlist. Name a public playlist after the tag and the value, like Videojuegos: Zelda, or Genre: Rock for a genre, and that tile shows the playlist's cover. Capitals and accents in the name do not matter. The playlist has to be public, which is also why every account on the server sees the same picture. A public playlist named this way is left out of your playlist lists, Add to Playlist and CarPlay. A private one, or one whose first part is not Genre or one of your album tags, stays a normal playlist.
+Picks which of your Navidrome album tags get their own row in Library, next to Genres. What it does. The list names the custom album tags your server's albums carry, beyond genre and label, such as Platform or Franchise. Each has a switch. A tag you switch on is a row next to Genres in the Library tab on iPhone and in the sidebar on iPad. It lists the tag's values with their album counts, and a value opens its albums. The row shows only when the server is Navidrome and answers its own web API for your sign-in. On Apple TV the row is in Settings too. A pinned tag there is a tab in Library. How to change it. Open Settings. Tap Server & library. Find Pinned Tags and change it. Good to know. Navidrome keeps no picture for a genre or a tag value, so NaviBeat takes one from a playlist. Name a public playlist after the tag and the value, like Videojuegos: Zelda, or Genre: Rock for a genre, and that tile shows the playlist's cover. Capitals and accents in the name do not matter. The playlist has to be public, which is also why every account on the server sees the same picture. A public playlist named this way is left out of your playlist lists, Add to Playlist and CarPlay. A private one, or one whose first part is not Genre or one of your album tags, stays a normal playlist.
 
 ### Skipped in albums
 URL: https://navibeat.app/wiki/skipped-in-albums
 Where: Settings > Server & library > Skipped in albums
-Platforms: iPhone, iPad, Mac
+Platforms: iPhone, iPad, Mac, Apple TV
 Lists the songs you chose to leave out when their album, playlist or artist plays. What it does. A song on this list is skipped when its album, a playlist or an artist plays through. It still plays when you pick it yourself. Open the list to see every skipped song and to put one back. How to change it. Open Settings. Tap Server & library. Find Skipped in albums and change it.
 
 ## Playback & audio
@@ -315,7 +340,7 @@ URL: https://navibeat.app/wiki/only-away-from-home
 Where: Settings > Playback & audio > Quality & streaming > Only away from home
 Platforms: iPhone, iPad, Mac
 Default: Off
-Streams as usual on your home network, and plays downloads everywhere else. What it does. On your home network NaviBeat streams, so your quality settings still apply. Anywhere else, a downloaded song plays from the device. On cellular your downloads always play from the device, with or without this switch. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find Only away from home and change it. Good to know. The switch appears once Prefer downloaded music is on. It needs NaviBeat to have reached your server once from your home network, or a home network address saved under Server. Until then it is greyed out.
+Streams as usual on your home network, and plays downloads everywhere else. What it does. On your home network NaviBeat streams, so your quality settings still apply. Anywhere else, a downloaded song plays from the device. On cellular your downloads always play from the device, with or without this switch. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find Only away from home and change it. Good to know. The switch appears once Prefer downloaded music is on. It needs NaviBeat to have reached your server once from your home network, or a home address saved under Server. Until then it is greyed out.
 
 ### Continue on this device card
 URL: https://navibeat.app/wiki/continue-on-this-device-card
@@ -384,7 +409,7 @@ URL: https://navibeat.app/wiki/submit-play-history-to-server
 Where: Settings > Playback & audio > Quality & streaming > Submit play history to server
 Platforms: iPhone, iPad, Mac
 Default: On
-Sends the songs you play to your Navidrome server, which counts them and can pass them on to Last.fm or ListenBrainz. What it does. With this on, every song you play is reported to your server. Navidrome uses it for play counts and Recently Played, and if you set up scrobbling in Navidrome, it forwards your plays from there. NaviBeat never scrobbles to Last.fm by itself. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find Submit play history to server and change it.
+Sends the songs you play to your Navidrome server, which counts them and can pass them on to Last.fm or ListenBrainz. What it does. With this on, every song you play is reported to your server. Navidrome uses it for play counts and Recently Played, and if you set up scrobbling in Navidrome, it forwards your plays from there. NaviBeat scrobbles to Last.fm itself only with Scrobble from NaviBeat on. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find Submit play history to server and change it.
 
 ### Remember position in playlists and albums
 URL: https://navibeat.app/wiki/remember-position-in-playlists-and-albums
@@ -411,8 +436,9 @@ Shuffle picks each next song to fit the one before it, using your tags. What it 
 URL: https://navibeat.app/wiki/group-classical-works-on-album-pages
 Where: Settings > Playback & audio > Quality & streaming > Group classical works on album pages
 Platforms: iPhone, iPad, Mac
+Status: In beta: Play Work, Play Work Next and Add Work to Playlist are in the TestFlight beta now, coming to the App Store with 1.6.
 Default: On
-Album pages gather a work's movements under one heading. What it does. A classical album shows each work as a heading with its movements under it. Off shows the plain track list with disc headers, which follow your files' disc subtitles when they have them. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find Group classical works on album pages and change it.
+Album pages gather a work's movements under one heading. What it does. A classical album shows each work as a heading with its movements under it. Off shows the plain track list with disc headers, which follow your files' disc subtitles when they have them. Long-press a work's heading (right-click on the Mac) for Play Work, Play Work Next, Add Work to Queue and Add Work to Playlist. Each one takes every movement of that work, in the order on screen. On Apple TV the same four actions are in the menu of each movement of the work. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find Group classical works on album pages and change it.
 
 ### Gapless playback
 URL: https://navibeat.app/wiki/gapless-playback
@@ -432,8 +458,16 @@ When an album ends, the same artist's next album follows. What it does. Play an 
 URL: https://navibeat.app/wiki/automix
 Where: Settings > Playback & audio > Quality & streaming > AutoMix
 Platforms: iPhone, iPad, Mac, Apple TV
+Status: In beta: AutoMix plays is in the TestFlight beta now, coming to the App Store with 1.6.
 Default: Off
-Keeps the music going with similar songs when your queue ends. What it does. When the last song in the queue finishes, AutoMix adds similar songs and keeps playing. Where the similar songs come from is set under AutoMix seeds from. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find AutoMix and change it.
+Keeps the music going with similar songs when your queue ends. What it does. When the last song in the queue finishes, AutoMix adds similar songs and keeps playing. Where the similar songs come from is set under AutoMix seeds from. With AutoMix on, AutoMix plays lets you pick something else to add: the same artist, the same genre or random songs. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find AutoMix and change it.
+
+### AutoMix plays
+URL: https://navibeat.app/wiki/automix-plays
+Where: Settings > Playback & audio > Quality & streaming > AutoMix plays
+Platforms: iPhone, iPad, Mac, Apple TV
+Status: In beta: in the TestFlight beta now, coming to the App Store with 1.6.
+What AutoMix adds when your queue ends: similar songs, the same artist, the same genre or random songs. What it does. The row shows only while AutoMix is on. AutoMix looks at the last song in the queue and adds more music from there. If Same artist or Same genre finds nothing, it goes on with similar songs, so the music does not stop. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find AutoMix plays and change it. Options. OptionWhat it doesDefault. Similar songsSongs similar to the last one in the queue. This is what AutoMix has always done.Yes. Same artistMore songs by the artist of the last song, taken from up to three of their albums picked at random. Same genreRandom songs from your library in the genre of the last song. RandomRandom songs from your whole library. Good to know. A song with no genre tag gives Same genre nothing to match, so AutoMix adds similar songs. Where the similar songs come from is set under AutoMix seeds from.
 
 ### Fade on pause and play
 URL: https://navibeat.app/wiki/fade-on-pause-and-play
@@ -525,6 +559,14 @@ Where: Settings > Playback & audio > Quality & streaming > Sleep timer default
 Platforms: iPhone, iPad, Mac
 Default: 30 Minutes
 The sleep timer choice that is picked first when you open the Sleep Timer menu. What it does. Open the Sleep Timer from Now Playing and this preset is highlighted first. Choices go from End of Track and 5 minutes up to 4 hours. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find Sleep timer default and change it.
+
+### Fade out before the sleep timer pauses
+URL: https://navibeat.app/wiki/fade-out-before-the-sleep-timer-pauses
+Where: Settings > Playback & audio > Quality & streaming > Fade out before the sleep timer pauses
+Platforms: iPhone, iPad, Mac, Apple TV
+Status: In beta: in the TestFlight beta now, coming to the App Store with 1.6.
+Default: Off
+Lowers the sound over the last 10 seconds of a sleep timer, then pauses. What it does. With this off, the sleep timer pauses the music at once when it runs out. With it on, the last 10 seconds of a timed sleep get quieter, then the music pauses. After the pause your volume is back where you had it, so the next Play sounds as it did before. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find Fade out before the sleep timer pauses and change it. Good to know. End of Track never fades. The song ends by itself. Change the volume during the fade and the fade stops. Your volume stays. Pause during the fade and the volume goes back at once. While a cast speaker or another NaviBeat device is playing the music, the pause stays instant.
 
 ### Output device
 URL: https://navibeat.app/wiki/output-device
@@ -710,8 +752,9 @@ Shows who composed each song: before the artist on album pages, and under the ar
 URL: https://navibeat.app/wiki/show-star-ratings
 Where: Settings > Appearance & language > Theme & accent > Show star ratings
 Platforms: iPhone, iPad, Mac
+Status: In beta: The stars on the iPad player bar are in the TestFlight beta now, coming to the App Store with 1.6.
 Default: On
-Shows star ratings on song rows, album and artist headers and Now Playing. What it does. Off hides the stars. The context menu still has Rate. How to change it. Open Settings. Tap Appearance & language. Tap Theme & accent. Find Show star ratings and change it.
+Shows star ratings on song rows, album and artist headers and Now Playing. What it does. Off hides the stars. The context menu still has Rate. On an iPad, the player bar at the bottom also shows the stars of the playing song when the bar is wide enough. Tap a star to rate the song. On a narrower bar the rating stays in the bar's .. menu, under Rate. How to change it. Open Settings. Tap Appearance & language. Tap Theme & accent. Find Show star ratings and change it.
 
 ### Theme
 URL: https://navibeat.app/wiki/theme
@@ -722,9 +765,9 @@ Dark, Light or System appearance for NaviBeat. What it does. System follows your
 ### Accent color
 URL: https://navibeat.app/wiki/accent-color
 Where: Settings > Appearance & language > Theme & accent > Accent color
-Platforms: iPhone, iPad, Mac
+Platforms: iPhone, iPad, Mac, Apple TV
 Default: NaviBeat Amber
-The highlight color for buttons, sliders and selections. What it does. Pick a preset, choose any color, or type a hex code. Reset to NaviBeat Amber goes back to the default orange. How to change it. Open Settings. Tap Appearance & language. Tap Theme & accent. Find Accent color and change it.
+The highlight color for buttons, sliders and selections. What it does. Pick a preset, choose any color, or type a hex code. Reset to NaviBeat Amber goes back to the default orange. On Apple TV the row offers the preset colors. How to change it. Open Settings. Tap Appearance & language. Tap Theme & accent. Find Accent color and change it.
 
 ### Album titles
 URL: https://navibeat.app/wiki/album-titles
@@ -951,7 +994,7 @@ URL: https://navibeat.app/wiki/show-bio-on-artist-pages
 Where: Settings > Appearance & language > Artists & albums > Show bio on artist pages
 Platforms: iPhone, iPad, Mac, Apple TV
 Default: On
-Shows the artist's biography on their artist page. What it does. The biography comes from your server or from Last.fm. How to change it. Open Settings. Tap Appearance & language. Tap Artists & albums. Find Show bio on artist pages and change it.
+Shows the artist's biography on their artist page. What it does. The biography comes from your server or from Last.fm. With Use free online sources on, Wikipedia fills in when your server has none. How to change it. Open Settings. Tap Appearance & language. Tap Artists & albums. Find Show bio on artist pages and change it.
 
 ### Show top songs on artist pages
 URL: https://navibeat.app/wiki/show-top-songs-on-artist-pages
@@ -1061,7 +1104,7 @@ URL: https://navibeat.app/wiki/show-quality-badge
 Where: Settings > Appearance & language > Now Playing > Show quality badge
 Platforms: iPhone, iPad, Mac
 Default: On
-Shows the format and quality of the playing song on Now Playing, like HI-RES 24/96. What it does. The badge tells you what you hear: the original file, a converted stream (TRANSCODE) or a download (DOWNLOAD). Tap it on Now Playing to switch between Detailed and Simple. How to change it. Open Settings. Tap Appearance & language. Tap Now Playing. Find Show quality badge and change it.
+Shows the format and quality of the playing song on Now Playing, like HI-RES 24/96. What it does. The badge tells you what you hear: the original file, a converted stream (TRANSCODE) or a download (DOWNLOAD). Touch and hold it on Now Playing (right-click on the Mac) to switch between Detailed and Simple, or use the switch in Audio Path. How to change it. Open Settings. Tap Appearance & language. Tap Now Playing. Find Show quality badge and change it.
 
 ### Player badge style
 URL: https://navibeat.app/wiki/player-badge-style
@@ -1176,7 +1219,9 @@ Shows covers that are not square whole, without cropping them to a square. What 
 URL: https://navibeat.app/wiki/carplay-buttons
 Where: Settings > Appearance & language > Now Playing > CarPlay Buttons
 Platforms: iPhone, iPad
-Choose and order the buttons on the CarPlay Now Playing screen. What it does. CarPlay has room for a few buttons next to the playback controls. Pick which ones it shows and in what order. How to change it. Open Settings. Tap Appearance & language. Tap Now Playing. Find CarPlay Buttons and change it.
+Status: In beta: The Instant Mix button is in the TestFlight beta now, coming to the App Store with 1.6.
+Default: Shuffle, Repeat, Favorite, AutoMix
+Choose and order the buttons on the CarPlay Now Playing screen. What it does. CarPlay has room for a few buttons next to the playback controls. Pick which ones it shows and in what order. Buttons under Shown are in the car. Use the arrows to move one and the red minus to take it off. Tap a button under Add to show it. The car takes up to 5. You can choose from Shuffle, Repeat, Favorite, AutoMix, Skip back, Skip forward and Instant Mix. Instant Mix starts a mix from the song that is playing. The song keeps playing and the mix replaces what was up next. It does nothing while a radio station plays. How to change it. Open Settings. Tap Appearance & language. Tap Now Playing. Find CarPlay Buttons and change it.
 
 ### Badges under the progress bar
 URL: https://navibeat.app/wiki/badges-under-the-progress-bar
@@ -1207,19 +1252,20 @@ Softly blurs lyric lines far from the one being sung. What it does. Your eye sta
 ### Animation
 URL: https://navibeat.app/wiki/animation
 Where: Settings > Appearance & language > Lyrics > Animation
-Platforms: iPhone, iPad, Mac
+Platforms: iPhone, iPad, Mac, Apple TV
+Default: Fast
 Sets how fast the lyrics move: Smooth, Fast or Instant. What it does. Smooth: words fade in and the lines glide. The original look. Fast: the same movement, about twice as quick. Instant: no animation. Each word lights up exactly on its timestamp, which needs word-by-word lyrics from your server. How to change it. Open Settings. Tap Appearance & language. Tap Lyrics. Find Animation and change it. Good to know. Every animation on the lyrics screen follows this choice, not only the word highlight.
 
 ### Text size
 URL: https://navibeat.app/wiki/text-size-lyrics
 Where: Settings > Appearance & language > Lyrics > Text size
-Platforms: iPhone, iPad, Mac
+Platforms: iPhone, iPad, Mac, Apple TV
 Sets the size of the lyrics: Small, Medium or Large. What it does. Small is the size lyrics always had. Medium and Large open the rows up. How to change it. Open Settings. Tap Appearance & language. Tap Lyrics. Find Text size and change it. Good to know. On the Mac, Appearance has its own Text size for the whole app. This one changes the lyrics only.
 
 ### Active line color
 URL: https://navibeat.app/wiki/active-line-color
 Where: Settings > Appearance & language > Lyrics > Active line color
-Platforms: iPhone, iPad, Mac
+Platforms: iPhone, iPad, Mac, Apple TV
 Chooses the color of the lyric line being sung: your accent color, or white. What it does. Default uses the accent color. White keeps the current line readable over a warm cover. How to change it. Open Settings. Tap Appearance & language. Tap Lyrics. Find Active line color and change it. Options. OptionWhat it doesDefault. Active line colorDefault or White.Yes.
 
 ### Hide section title on widgets
@@ -1250,19 +1296,19 @@ Keeps your NaviBeat settings the same on all your Apple devices, through iCloud.
 URL: https://navibeat.app/wiki/last-fm
 Where: Settings > Scrobbling & stats > Last.fm
 Platforms: iPhone, iPad, Mac, Apple TV, Apple Watch
-Connect your Last.fm account for listener counts, similar music, your stats, mixes and Year in Review. What it does. Last.fm is optional. Once connected, NaviBeat reads your Last.fm data back into the player: listener counts, similar songs and artists, your top artists and songs, and Discover Mix. NaviBeat never scrobbles to Last.fm by itself. Your plays go to your Navidrome server, which forwards them to Last.fm if you set that up in Navidrome. How to change it. Open Settings and tap Scrobbling & stats. Tap Last.fm and sign in on last.fm. Come back to NaviBeat. The switches under it choose what Last.fm adds. Good to know. Disconnecting stops NaviBeat from reading your Last.fm data. You can also remove NaviBeat at last.fm, Settings, Applications.
+Connect your Last.fm account for listener counts, similar music, your stats, mixes and Year in Review. What it does. Last.fm is optional. Once connected, NaviBeat reads your Last.fm data back into the player: listener counts, similar songs and artists, your top artists and songs, and Discover Mix. Your plays go to your Navidrome server, which forwards them to Last.fm if you set that up in Navidrome. NaviBeat scrobbles to Last.fm itself only if you turn on Scrobble from NaviBeat. How to change it. Open Settings and tap Scrobbling & stats. Tap Last.fm and sign in on last.fm. Come back to NaviBeat. The switches under it choose what Last.fm adds. Good to know. Disconnecting stops NaviBeat from reading your Last.fm data. You can also remove NaviBeat at last.fm, Settings, Applications.
 
 ### Similar albums on album detail
 URL: https://navibeat.app/wiki/similar-albums-on-album-detail
 Where: Settings > Scrobbling & stats > Similar albums on album detail
-Platforms: iPhone, iPad, Mac
+Platforms: iPhone, iPad, Mac, Apple TV
 Shows a shelf of similar albums at the bottom of each album page, from Last.fm. How to change it. Open Settings. Tap Scrobbling & stats. Find Similar albums on album detail and change it.
 
 ### Similar artists on artist and album pages
 URL: https://navibeat.app/wiki/similar-artists-on-artist-and-album-pages
 Where: Settings > Scrobbling & stats > Similar artists on artist and album pages
 Platforms: iPhone, iPad, Mac
-Shows a shelf of similar artists at the bottom of artist and album pages. What it does. The artists come from Last.fm or ListenBrainz, whichever you connected. How to change it. Open Settings. Tap Scrobbling & stats. Find Similar artists on artist and album pages and change it.
+Shows a shelf of similar artists at the bottom of artist and album pages. What it does. The artists come from the main source you pick in Sources. The other sources fill in when it has no answer. How to change it. Open Settings. Tap Scrobbling & stats. Find Similar artists on artist and album pages and change it.
 
 ### Listener counts on Now Playing
 URL: https://navibeat.app/wiki/listener-counts-on-now-playing
@@ -1280,7 +1326,7 @@ Shows how many times you played the song on Now Playing, as a small YOU pill. Wh
 ### Similar tracks on Now Playing
 URL: https://navibeat.app/wiki/similar-tracks-on-now-playing
 Where: Settings > Scrobbling & stats > Similar tracks on Now Playing
-Platforms: iPhone, iPad, Mac
+Platforms: iPhone, iPad, Mac, Apple TV
 Shows a shelf of similar songs under the song on Now Playing, from Last.fm. How to change it. Open Settings. Tap Scrobbling & stats. Find Similar tracks on Now Playing and change it.
 
 ### Show on Last.fm context menu
@@ -1307,6 +1353,13 @@ Where: Settings > Scrobbling & stats > Sync favorites with Last.fm
 Platforms: iPhone, iPad, Mac, Apple TV
 Keeps your NaviBeat favorites and your Last.fm loved songs in sync, both ways. What it does. Favorite a song in NaviBeat and it is loved on Last.fm, and the other way round. Songs not yet in your library are remembered and applied when they appear. Sync now runs it at once and shows how many songs matched. How to change it. Open Settings. Tap Scrobbling & stats. Find Sync favorites with Last.fm and change it.
 
+### Scrobble from NaviBeat
+URL: https://navibeat.app/wiki/scrobble-from-navibeat
+Where: Settings > Scrobbling & stats > Scrobble from NaviBeat
+Platforms: iPhone, iPad, Mac, Apple TV
+Default: Off
+Lets NaviBeat send the songs you play to Last.fm itself, instead of only through your Navidrome server. What it does. Off by default. With it off, your plays go to your server, and Last.fm sees them only if your server forwards them. With it on, NaviBeat sends now playing and finished songs to your connected Last.fm account. A line under the switch says whether your server already scrobbles for this device, does not, or NaviBeat cannot tell. If the server already scrobbles and you turn this on, NaviBeat asks first, so a song is not counted twice. Where it can, it offers to stop server scrobbling for this device. How to change it. Open Settings and tap Scrobbling & stats. Connect Last.fm if it is not connected yet. Turn on Scrobble from NaviBeat and answer the question if it appears. Good to know. The switch shows only while a Last.fm account is connected, and it is kept per server account.
+
 ### Last.fm gateway
 URL: https://navibeat.app/wiki/last-fm-gateway
 Where: Settings > Scrobbling & stats > Last.fm gateway
@@ -1317,7 +1370,7 @@ Sends NaviBeat's Last.fm requests to another address, like a self-hosted gateway
 URL: https://navibeat.app/wiki/listenbrainz
 Where: Settings > Scrobbling & stats > ListenBrainz
 Platforms: iPhone, iPad, Mac, Apple TV
-Connect ListenBrainz for your listen stats, Weekly and Daily Jams, and loved songs. What it does. ListenBrainz is optional and free. NaviBeat reads your listen count, top artists and mixes. It writes one thing: favoriting a song loves it on ListenBrainz, which you can switch off. NaviBeat never submits your listens. Your plays go to your Navidrome server, which can forward them to ListenBrainz if you set that up. How to change it. Open Settings. Tap Scrobbling & stats. Find ListenBrainz and change it. Good to know. Connect once and it syncs to your other devices.
+Connect ListenBrainz for your listen stats, Weekly and Daily Jams, and loved songs. What it does. ListenBrainz is optional and free. NaviBeat reads your listen count, top artists and mixes. Favoriting a song loves it on ListenBrainz, which you can switch off. Your plays go to your Navidrome server, which can forward them to ListenBrainz if you set that up. NaviBeat submits listens itself only if you turn on Scrobble from NaviBeat. How to change it. Open Settings. Tap Scrobbling & stats. Find ListenBrainz and change it. Good to know. Connect once and it syncs to your other devices.
 
 ### Your ListenBrainz shelf
 URL: https://navibeat.app/wiki/your-listenbrainz-shelf
@@ -1343,6 +1396,13 @@ Where: Settings > Scrobbling & stats > Sync favorites with ListenBrainz
 Platforms: iPhone, iPad, Mac, Apple TV
 Keeps your NaviBeat favorites and your ListenBrainz loved songs in sync. What it does. Songs not yet in your library are remembered and applied when they appear. Removing a favorite in NaviBeat never removes a ListenBrainz love. How to change it. Open Settings. Tap Scrobbling & stats. Find Sync favorites with ListenBrainz and change it.
 
+### Scrobble from NaviBeat
+URL: https://navibeat.app/wiki/scrobble-from-navibeat-listenbrainz
+Where: Settings > Scrobbling & stats > Scrobble from NaviBeat
+Platforms: iPhone, iPad, Mac, Apple TV
+Default: Off
+Lets NaviBeat send the songs you play to ListenBrainz itself, instead of only through your Navidrome server. What it does. Off by default. With it off, your plays go to your server, and ListenBrainz sees them only if your server forwards them. With it on, NaviBeat sends now playing and finished songs to your connected ListenBrainz account. A line under the switch says whether your server already scrobbles for this device, does not, or NaviBeat cannot tell. If the server already scrobbles and you turn this on, NaviBeat asks first, so a song is not counted twice. Where it can, it offers to stop server scrobbling for this device. How to change it. Open Settings and tap Scrobbling & stats. Connect ListenBrainz if it is not connected yet. Turn on Scrobble from NaviBeat and answer the question if it appears. Good to know. The switch shows only while a ListenBrainz account is connected, and it is kept per server account.
+
 ### Use my own server
 URL: https://navibeat.app/wiki/use-my-own-server
 Where: Settings > Scrobbling & stats > Use my own server
@@ -1353,13 +1413,13 @@ Connects NaviBeat to your own ListenBrainz-compatible server instead of listenbr
 URL: https://navibeat.app/wiki/top-tags-on-artist-pages
 Where: Settings > Scrobbling & stats > Top tags on artist pages
 Platforms: iPhone, iPad, Mac, Apple TV
-Shows up to 3 popular tags under the artist name. What it does. The tags come from Last.fm or ListenBrainz, whichever is connected. How to change it. Open Settings. Tap Scrobbling & stats. Find Top tags on artist pages and change it.
+Shows up to 3 popular tags under the artist name. What it does. The tags come from the main source you pick in Sources. The other sources fill in when it has no answer. How to change it. Open Settings. Tap Scrobbling & stats. Find Top tags on artist pages and change it.
 
 ### Sources
 URL: https://navibeat.app/wiki/sources
 Where: Settings > Scrobbling & stats > Sources
 Platforms: iPhone, iPad, Mac, Apple TV
-Pick the main source for your stats, mixes and music data, and let the others fill in when it has nothing. What it does. Main source is Last.fm, ListenBrainz or Your server. Only connected accounts are offered; Your server is always there. Fill gaps from the other sources is on by default. When the main source answers with an error (Last.fm "Pro Required", a rate limit) or nothing at all, or there is no network, the next source in the row is asked. Connected lists your accounts. Deezer and MusicBrainz are free and need no account. Per area has one row for each area: Listening Stats, the heatmap and listening clock, Made for You, similar artists, similar songs, popular songs, listener counts, tags and genres, favorites sync and artist images. The row shows the source used first, and the ones after it as "then ...". Open the row's menu to pick which source is first. How to change it. Open Settings. Tap Scrobbling & stats. Find Sources and change it. Options. OptionWhat it doesDefault. Main sourceLast.fm, ListenBrainz or Your server. If you never pick one, NaviBeat keeps what you had before: Last.fm first when it is connected.Last.fm when connected. Fill gaps from the other sourcesOn: the next source steps in. Off: only the first source of each area is asked.On. Good to know. Some areas are shown but not reordered here: favorites sync goes to every connected account, both ways; artist images come from your server and then Deezer; the heatmap and listening clock are the same as Listening Stats; popular songs are set in Artists & albums. Similar songs follow this order when AutoMix is set to Best available. MusicBrainz tags come through the ListenBrainz connection, so they are offered while ListenBrainz is connected. Scrobbling stays with your Navidrome server, which forwards plays to Last.fm or ListenBrainz. Listening Stats from ListenBrainz offers Week, Month, This Year and All Time, and the line under the stats names the source and, when ListenBrainz last updated the numbers, the day.
+Pick the main source for your stats, mixes and music data, and let the others fill in when it has nothing. What it does. Main source is Last.fm, ListenBrainz or Your server. Only connected accounts are offered; Your server is always there. Fill gaps from the other sources is on by default. When the main source answers with an error (Last.fm "Pro Required", a rate limit) or nothing at all, or there is no network, the next source in the row is asked. Connected lists your accounts. Deezer and MusicBrainz are free and need no account. Per area has one row for each area: Listening Stats, the heatmap and listening clock, Made for You, similar artists, similar songs, popular songs, listener counts, tags and genres, favorites sync and artist images. The row shows the source used first, and the ones after it as "then ...". Open the row's menu to pick which source is first. How to change it. Open Settings. Tap Scrobbling & stats. Find Sources and change it. Options. OptionWhat it doesDefault. Main sourceLast.fm, ListenBrainz or Your server. If you never pick one, NaviBeat keeps what you had before: Last.fm first when it is connected.Last.fm when connected. Fill gaps from the other sourcesOn: the next source steps in. Off: only the first source of each area is asked.On. Good to know. Some areas are shown but not reordered here: favorites sync goes to every connected account, both ways; artist images come from your server and then Deezer; the heatmap and listening clock are the same as Listening Stats; popular songs are set in Artists & albums. Similar songs follow this order when AutoMix is set to Best available. MusicBrainz tags come through the ListenBrainz connection, so they are offered while ListenBrainz is connected. Scrobbling is not set here. Your plays go to your Navidrome server, which can forward them. NaviBeat sends them to Last.fm or ListenBrainz itself only with Scrobble from NaviBeat on. Listening Stats from ListenBrainz offers Week, Month, This Year and All Time, and the line under the stats names the source and, when ListenBrainz last updated the numbers, the day.
 
 ### AutoMix seeds from
 URL: https://navibeat.app/wiki/automix-seeds-from
@@ -1385,7 +1445,7 @@ Your Last.fm and ListenBrainz rows skip artists and songs you do not have. What 
 URL: https://navibeat.app/wiki/year-in-review
 Where: Settings > Scrobbling & stats > Year in Review
 Platforms: iPhone, iPad, Mac, Apple TV
-A Wrapped-style recap of your year: top artist, top song and listening totals. What it does. Open it from Settings or the banner on Home. The recap gets better once Last.fm is connected and you have built up play history. How to change it. Open Settings. Tap Scrobbling & stats. Find Year in Review and change it.
+A recap of your year: top artist, top song and listening totals. What it does. Open it from Settings or the banner on Home. The recap gets better once Last.fm is connected and you have built up play history. Through January it shows the year that just ended. How to change it. Open Settings. Tap Scrobbling & stats. Find Year in Review and change it.
 
 ## Devices
 
@@ -1488,7 +1548,7 @@ How many songs you downloaded and how much space they take. What it does. The ro
 URL: https://navibeat.app/wiki/download-queue
 Where: Settings > Downloads & storage > Download queue
 Platforms: iPhone, iPad, Mac
-Shows downloads in progress, including songs being sent to your Apple Watch. What it does. You see how many songs of the current batch are done, or Idle when nothing downloads. How to change it. Open Settings. Tap Downloads & storage. Find Download queue and change it.
+Shows downloads in progress, including songs being sent to your Apple Watch. What it does. You see how many songs of the current batch are done, or Idle when nothing downloads. On iPhone and iPad the row says Waiting for Wi-Fi while downloads wait for Wi-Fi. How to change it. Open Settings. Tap Downloads & storage. Find Download queue and change it.
 
 ### Concurrent downloads
 URL: https://navibeat.app/wiki/concurrent-downloads
@@ -1600,13 +1660,13 @@ Shares your NaviBeat settings with someone else as a link or a QR code. What it 
 ### What's New & Tips
 URL: https://navibeat.app/wiki/what-s-new-and-tips
 Where: Settings > About > What's New & Tips
-Platforms: iPhone, iPad, Mac
+Platforms: iPhone, iPad, Mac, Apple TV
 What changed in recent versions, and tips for features you may have missed. How to change it. Open Settings. Tap About. Find What's New & Tips and change it.
 
 ### Show What's New after an update
 URL: https://navibeat.app/wiki/show-what-s-new-after-an-update
 Where: Settings > About > Show What's New after an update
-Platforms: iPhone, Mac, Apple TV
+Platforms: iPhone, iPad, Mac, Apple TV
 Status: In beta: in the TestFlight beta now, coming to the App Store with 1.5.12.
 Default: On
 Opens What's New on its own the first time NaviBeat starts after an update. What it does. Turn it off and What's New stays closed after updates. Settings, What's New & Tips still opens it whenever you want. While CarPlay is connected, What's New never opens on its own. It waits until you next open NaviBeat on the phone without CarPlay. The switch follows your Apple Account through Sync settings, and it is in the file Export settings writes. How to change it. Open Settings. Tap About. Find Show What's New after an update and change it.
@@ -1627,7 +1687,7 @@ Other apps by the developer of NaviBeat. What it does. Cards for NaviFin (a Jell
 URL: https://navibeat.app/wiki/privacy
 Where: Settings > About > Privacy
 Platforms: iPhone, iPad, Mac
-What NaviBeat does with your data: it talks only to your own server. What it does. There is no NaviBeat backend, no analytics, no telemetry and no third-party SDK in the app. Your server password is kept in the device Keychain. How to change it. Open Settings. Tap About. Find Privacy and change it.
+What NaviBeat does with your data, and which outside services it can contact. What it does. NaviBeat talks to the server you pair it with. There is no NaviBeat backend, no analytics, no telemetry and no third-party SDK in the app. Your server password is kept in the device Keychain. Last.fm and ListenBrainz are optional. Connect neither and NaviBeat never contacts them. It sends your listens to one of them only with Scrobble from NaviBeat on for that service, which is off until you turn it on. With Use free online sources on, which is the default, NaviBeat sends artist and album names and their MusicBrainz ids to Wikipedia, MusicBrainz, Deezer and the Cover Art Archive. No account is used and no personal data is sent. Turn the switch off, or turn on Offline Mode, and nothing is sent for these features. How to change it. Open Settings. Tap About. Find Privacy and change it.
 
 ### Run setup again
 URL: https://navibeat.app/wiki/run-setup-again
