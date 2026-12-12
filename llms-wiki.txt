@@ -1177,7 +1177,7 @@ Picks where the YOU number on Now Playing comes from: Last.fm or your Navidrome 
 URL: https://navibeat.app/wiki/player-buttons
 Where: Settings > Appearance & language > Now Playing > Player Buttons
 Platforms: iPhone, iPad, Mac
-Choose and order the buttons on the Now Playing screen. What it does. Open Player Buttons to pick which extra buttons Now Playing shows, like shuffle, repeat, favorite or AutoMix, and drag them into the order you want. How to change it. Open Settings. Tap Appearance & language. Tap Now Playing. Find Player Buttons and change it.
+Choose and order the buttons on the Now Playing screen. What it does. On iPhone and iPad, Player Buttons sets the row of buttons under the playback controls: Output, Up Next, Lyrics, Sleep Timer and Visualizer. Buttons under Shown are on the screen. Use the arrows to move one and the red minus to take it off. Tap a button under Add to show it. The Visualizer button is offered only while the visualizer is turned on. On the Mac it is a list of switches for the player bar: Shuffle, Repeat, AutoMix, Skip back and Skip forward. The bar keeps each button in its own place, so the Mac picks which ones show, not their order. How to change it. Open Settings. Tap Appearance & language. Tap Now Playing. Find Player Buttons and change it.
 
 ### Swipe the cover to change track
 URL: https://navibeat.app/wiki/swipe-the-cover-to-change-track
