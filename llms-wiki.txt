@@ -632,6 +632,12 @@ Where: Settings > Playback & audio > Equalizer & effects > Preamp
 Platforms: iPhone, iPad, Mac, Apple TV
 ReplayGain evens out loudness between songs. Mode picks how, Preamp adds a few dB on top. What it does. Songs are mastered at different loudness. ReplayGain reads the gain tags in your files and turns loud songs down and quiet songs up, so you do not reach for the volume between tracks. Auto uses album gain when the queue is one album, so the album keeps its own dynamics, and track gain for mixed queues like playlists, shuffle and favorites. How to change it. Open Settings. Tap Playback & audio. Tap Equalizer & effects. Find Preamp and change it. Options. OptionWhat it doesDefault. ModeOff, Auto, Track or Album.Auto. PreampAdds from -15 to +15 dB on top, in 0.5 dB steps. ReplayGain usually leaves headroom, so a small boost makes up for it.0 dB. Good to know. ReplayGain needs gain tags in your files. Songs without them play as they are. The equalizer has its own, separate Preamp for headroom.
 
+### Output level
+URL: https://navibeat.app/wiki/output-level
+Where: Settings > Playback & audio > Equalizer & effects > Output level
+Platforms: iPhone, iPad, Mac, Apple TV
+Output level turns every song down by a fixed amount, from 0 to -15 dB. What it does. Some speakers and receivers play NaviBeat louder than other apps. Output level brings it down so you do not have to fight the remote or the volume knob every time you switch. It works on every song, with or without ReplayGain tags, and whether ReplayGain is on or off. When ReplayGain is on, the two add up. How to change it. Open Settings. Tap Playback & audio. Tap Equalizer & effects. Find Output level and change it. Options. OptionWhat it doesDefault. Output levelTurns playback down from 0 to -15 dB, in 0.5 dB steps. It sits right under Preamp.0 dB. Good to know. 0 dB leaves the sound exactly as it was. With Direct Playback on, NaviBeat leaves the audio untouched on the System engine, so Output level does not apply there.
+
 ### Overlap tracks
 URL: https://navibeat.app/wiki/overlap-tracks
 Where: Settings > Playback & audio > Equalizer & effects > Overlap tracks
@@ -1267,6 +1273,58 @@ URL: https://navibeat.app/wiki/active-line-color
 Where: Settings > Appearance & language > Lyrics > Active line color
 Platforms: iPhone, iPad, Mac, Apple TV
 Chooses the color of the lyric line being sung: your accent color, or white. What it does. Default uses the accent color. White keeps the current line readable over a warm cover. How to change it. Open Settings. Tap Appearance & language. Tap Lyrics. Find Active line color and change it. Options. OptionWhat it doesDefault. Active line colorDefault or White.Yes.
+
+### Visualizer
+URL: https://navibeat.app/wiki/visualizer
+Where: Settings > Appearance & language > Visualizer > Visualizer
+Platforms: iPhone, iPad, Mac
+Default: Off
+Turns on the music visualizer, a moving picture drawn from the song that is playing, made with MilkDrop presets. What it does. The visualizer is off until you turn it on. While it is off, the other rows on the Visualizer page are greyed out. With it on, the Now Playing menu gets a Visualizer item, right under Playback Speed. It opens the visualizer full screen. You can also add a Visualizer button to the player in Player buttons; that button is only offered while the visualizer is on. The picture follows the sound NaviBeat plays. With the AudioStreaming playback engine it can always hear the song. With the System engine it needs the equalizer on, and the visualizer offers a Turn On Equalizer button when it is off. A flat equalizer is enough. How to change it. Open Settings. Tap Appearance & language. Tap Visualizer. Find Visualizer and change it. On the Mac the switch adds a Visualizer item to the Window menu instead. It opens the visualizer in its own window, and its keyboard shortcut can be changed in Keyboard Shortcuts. Good to know. The visualizer cannot hear the music with Direct Playback on, while another device plays it, or in Lockdown Mode. It says so on screen instead of drawing. The visualizer is not on Apple TV or Apple Watch.
+
+### Change Preset Automatically
+URL: https://navibeat.app/wiki/change-preset-automatically
+Where: Settings > Appearance & language > Visualizer > Change Preset Automatically
+Platforms: iPhone, iPad, Mac
+Default: On
+Moves the visualizer on to another preset by itself, every so often. What it does. With this on, the visualizer shows a new preset after the time set in Every. While it runs, the visualizer shows a small Auto label with the seconds. The Lock Preset button in the visualizer holds the preset that is showing. The automatic change waits until you unlock it, and the label then reads Locked. Turn it off to keep one preset until you change it yourself. Every is greyed out while it is off. How to change it. Open Settings. Tap Appearance & language. Tap Visualizer. Find Change Preset Automatically and change it. Good to know. It needs at least two presets to have anything to change to. This row is greyed out until Visualizer is on.
+
+### Every
+URL: https://navibeat.app/wiki/every
+Where: Settings > Appearance & language > Visualizer > Every
+Platforms: iPhone, iPad, Mac
+How long each preset stays before the visualizer changes to the next one. What it does. This is the time between automatic preset changes. It only matters while Change Preset Automatically is on, and it is greyed out when that is off. In the visualizer, picking a preset from the list or pressing Next or Previous starts the count again. How to change it. Open Settings. Tap Appearance & language. Tap Visualizer. Find Every and change it. Options. OptionWhat it doesDefault. 10 secondsChanges the preset every 10 seconds. 15 secondsChanges the preset every 15 seconds. 30 secondsChanges the preset every 30 seconds.Yes. 45 secondsChanges the preset every 45 seconds. 60 secondsChanges the preset every minute. 120 secondsChanges the preset every two minutes. Good to know. This row is greyed out until Visualizer is on.
+
+### Random Order
+URL: https://navibeat.app/wiki/random-order
+Where: Settings > Appearance & language > Visualizer > Random Order
+Platforms: iPhone, iPad, Mac
+Default: On
+Picks the next preset at random instead of going down the list. What it does. On, the next preset is any preset except the one showing. Off, the visualizer goes through the list in order: the built-in presets first, then your imported ones, each sorted by name. It applies to the automatic change and to the Next button. Previous goes back through the presets you already saw. The shuffle button inside the visualizer is the same switch. Changing one changes the other. How to change it. Open Settings. Tap Appearance & language. Tap Visualizer. Find Random Order and change it. Good to know. This row is greyed out until Visualizer is on.
+
+### Blend Time
+URL: https://navibeat.app/wiki/blend-time
+Where: Settings > Appearance & language > Visualizer > Blend Time
+Platforms: iPhone, iPad, Mac
+How long one preset takes to fade into the next. What it does. When the preset changes, the old picture melts into the new one over this time. Off cuts straight to the new preset. It is used for the automatic change, for Next and Previous, and when you pick a preset from the list. The first preset after the visualizer opens appears without a blend. How to change it. Open Settings. Tap Appearance & language. Tap Visualizer. Find Blend Time and change it. Options. OptionWhat it doesDefault. OffSwitches to the next preset at once. 1 sBlends over one second. 2.5 sBlends over two and a half seconds.Yes. 5 sBlends over five seconds. Good to know. This row is greyed out until Visualizer is on.
+
+### Presets
+URL: https://navibeat.app/wiki/presets-visualizer
+Where: Settings > Appearance & language > Visualizer > Presets
+Platforms: iPhone, iPad, Mac
+The list of visualizer presets: pick one, star your favorites, and import your own MilkDrop files. What it does. The row shows how many presets you have imported. Tap it to open the list. It is the same list the visualizer opens. The list has three filters, All, Favorites and Imported, and a search field. Tap the star next to a preset to add it to Favorites. A preset you pick here is the one the visualizer starts with next time. Import… takes MilkDrop .milk files and butterchurn .json presets, several at a time. NaviBeat tries each preset once before keeping it. A file it cannot use is listed by name with the reason, and the rest are still imported. Imported presets can be deleted with a swipe or from their context menu. The built-in presets are part of the app and cannot be deleted. How to change it. Open Settings. Tap Appearance & language. Tap Visualizer. Find Presets and change it. On the Mac, click Show… next to Presets to open the list. You can also drop preset files on the visualizer window to import them. Good to know. A file larger than 2 MB is refused. Importing a different preset with a name you already have keeps both. The new one gets a number, like "Name 2". The same file twice is kept once. Favorites and imported presets stay on the device they were added on. This row is greyed out until Visualizer is on.
+
+### Show Song Title
+URL: https://navibeat.app/wiki/show-song-title
+Where: Settings > Appearance & language > Visualizer > Show Song Title
+Platforms: iPhone, iPad, Mac
+Shows the song's title across the picture when a new song starts. What it does. With On Song Change, the title of the new song is drawn across the visualizer when the song changes. With Never, the picture stays clean. The title appears only when the song changes. The song that is already playing when you open the visualizer does not get one. How to change it. Open Settings. Tap Appearance & language. Tap Visualizer. Find Show Song Title and change it. Options. OptionWhat it doesDefault. On Song ChangeShows the title each time a new song starts.Yes. NeverNever shows the title. Good to know. This row is greyed out until Visualizer is on.
+
+### Keep Screen Awake
+URL: https://navibeat.app/wiki/keep-screen-awake
+Where: Settings > Appearance & language > Visualizer > Keep Screen Awake
+Platforms: iPhone, iPad, Mac
+Default: On
+Stops the screen from dimming and locking while the visualizer is in front. What it does. With this on, the screen stays on for as long as the visualizer is showing, even while it shows a message instead of the picture. When you close the visualizer, or it goes to the background, the screen sleeps as usual again. Turn it off to let the screen follow your Auto-Lock or display sleep time. How to change it. Open Settings. Tap Appearance & language. Tap Visualizer. Find Keep Screen Awake and change it. On the Mac it keeps the display from going to sleep while the visualizer window is showing. Good to know. This row is greyed out until Visualizer is on.
 
 ### Hide section title on widgets
 URL: https://navibeat.app/wiki/hide-section-title-on-widgets
