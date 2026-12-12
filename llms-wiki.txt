@@ -70,11 +70,12 @@ Show playlists as a list, find the songs you skip, play a selection next and sha
 - Classical works: On an album that groups works, long-press a work's heading (right-click on the Mac) for Play Work, Play Work Next, Add Work to Queue and Add Work to Playlist.
 - Rate from the iPad player bar: With Show star ratings on, the iPad player bar shows the stars of the playing song when the bar is wide enough. Tap a star to rate it.
 
-### Shortcuts
+### Shortcuts and Siri
 URL: https://navibeat.app/wiki/guide-shortcuts
-The NaviBeat actions in the Shortcuts app, and how to play an album by its name.
+The NaviBeat actions in the Shortcuts app, how to play an album by its name, and what to say to Siri.
 - The actions: In the Shortcuts app, add an action and search for NaviBeat. For playback there are Play or Pause, Pause, Resume, Next Track and Previous Track. To start music there are Play Playlist, Play Album, Play Artist, Play Song, Play Radio Station, Play Media, Play Favorites and Shuffle Library. Play Playlist, Play Album and Play Artist each have a Shuffle switch. The rest are Favorite Current Track, Get Current Track, Set Offline Mode, Switch Server, Turn On AutoMix, Turn Off AutoMix and Toggle AutoMix.
 - Play by name: Play Album, Play Artist, Play Song and Play Radio Station each take one you pick from the list, a name you type, or a Text variable from an earlier step of the shortcut. When the text is exactly a name, NaviBeat answers with that one alone. Capital letters and accents do not count. Otherwise it answers with the ones whose name starts with the text, then the ones that contain it. Play Media takes any text: an artist, album, song, playlist or radio station.
+- Siri: Say Play and a name, then using NaviBeat, in NaviBeat or over NaviBeat. For example: *Play Dark Side of the Moon using NaviBeat*. The name can be an artist, album, song, playlist or radio station, the same text Play Media takes. *Surprise me in NaviBeat*, *Play random songs in NaviBeat* or *Start a shuffle mix in NaviBeat* plays random songs from your library. *Play my starred songs in NaviBeat* or *Play loved tracks in NaviBeat* plays your favorites. *Like this song on NaviBeat* or *Star this song on NaviBeat* stars the song that is playing. *Turn on AutoMix on NaviBeat* and *Turn off AutoMix on NaviBeat* switch AutoMix. Plain *Play* without NaviBeat at the end goes to the system music app, so keep the app name in the sentence.
 - Start music when headphones connect: A Bluetooth automation with the Resume action starts NaviBeat when your headphones or speaker connect. The steps are under Resume with Shortcuts.
 
 ## Server & library
