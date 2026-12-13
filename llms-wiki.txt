@@ -426,6 +426,13 @@ Platforms: iPhone, iPad, Mac
 Default: On
 Shuffle moves whole classical works, so a symphony is not scattered across the queue. What it does. With this on, Shuffle treats the movements of one work as a block and keeps them in order. Music with no works is shuffled as before. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find Keep classical works together when shuffling and change it.
 
+### Keep albums together when shuffling
+URL: https://navibeat.app/wiki/keep-albums-together-when-shuffling
+Where: Settings > Playback & audio > Quality & streaming > Keep albums together when shuffling
+Platforms: iPhone, iPad, Mac, Apple TV, Apple Watch
+Default: Off
+Shuffle moves whole albums, so an album inside a playlist plays from its first song to its last before shuffle picks something else. What it does. With this on, songs from one album that sit together in a playlist or any other list play as a block, in the list's order. Shuffle then picks the next block at random. A loose song between albums is a block of one. Pressing Shuffle opens on the first song of a random album, never in the middle of one. Turning shuffle on while a song plays keeps that song playing and lets the rest of its album follow. The same album twice in one playlist, with other songs between, counts as two blocks: the order you set up in the playlist decides. A list that is a single album, such as the Shuffle button on an album page, is shuffled song by song, exactly as with the switch off. Blocks only start to count when the list holds two or more albums. While it is on, it takes the place of Smooth shuffle, and Smart Shuffle waits for the end of an album before it adds a suggestion. The Apple Watch has its own copy of the switch in its Settings, and its Shuffle buttons follow it. Turning it on on the iPhone does not turn it on on the watch. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find Keep albums together when shuffling and change it.
+
 ### Smooth shuffle
 URL: https://navibeat.app/wiki/smooth-shuffle
 Where: Settings > Playback & audio > Quality & streaming > Smooth shuffle
@@ -483,6 +490,13 @@ Where: Settings > Playback & audio > Quality & streaming > Fade duration
 Platforms: iPhone, iPad, Mac, Apple TV
 Default: 0.5 seconds
 How long the fade on pause and play takes. What it does. Pick from 0.2 to 2 seconds. The picker appears once Fade on pause and play is on. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find Fade duration and change it.
+
+### Pause at zero volume
+URL: https://navibeat.app/wiki/pause-at-zero-volume
+Where: Settings > Playback & audio > Quality & streaming > Pause at zero volume
+Platforms: iPhone, iPad, Mac, Apple TV
+Default: Off
+Turning the NaviBeat volume all the way down pauses the music, and turning it back up resumes it. What it does. With this on, the moment the NaviBeat volume reaches zero, playback pauses. It does not matter where the volume was moved: the slider in the app, or another device controlling this one, for example a phone controlling NaviBeat on the Apple TV. Turning the volume up again resumes from the same place, but only when the zero made the pause. If you pressed Pause yourself, raising the volume leaves it paused. If you press Play while the volume is at zero, the music plays silently, as you asked. The system volume does not count: the iPhone's side buttons, and the TV's own volume over HDMI, are not the NaviBeat volume, so they never pause anything. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find Pause at zero volume and change it.
 
 ### Keep display awake while playing
 URL: https://navibeat.app/wiki/keep-display-awake-while-playing
@@ -1279,8 +1293,8 @@ Chooses the color of the lyric line being sung: your accent color, or white. Wha
 URL: https://navibeat.app/wiki/visualizer
 Where: Settings > Appearance & language > Visualizer > Visualizer
 Platforms: iPhone, iPad, Mac
-Default: Off
-Turns on the music visualizer, a moving picture drawn from the song that is playing, made with MilkDrop presets. What it does. The visualizer is off until you turn it on. While it is off, the other rows on the Visualizer page are greyed out. With it on, the Now Playing menu gets a Visualizer item, right under Playback Speed. It opens the visualizer full screen. You can also add a Visualizer button to the player in Player buttons; that button is only offered while the visualizer is on. The picture follows the sound NaviBeat plays. With the AudioStreaming playback engine it can always hear the song. With the System engine it needs the equalizer on, and the visualizer offers a Turn On Equalizer button when it is off. A flat equalizer is enough. How to change it. Open Settings. Tap Appearance & language. Tap Visualizer. Find Visualizer and change it. On the Mac the switch adds a Visualizer item to the Window menu instead. It opens the visualizer in its own window, and its keyboard shortcut can be changed in Keyboard Shortcuts. Good to know. The visualizer cannot hear the music with Direct Playback on, while another device plays it, or in Lockdown Mode. It says so on screen instead of drawing. The visualizer is not on Apple TV or Apple Watch.
+Default: On
+Turns on the music visualizer, a moving picture drawn from the song that is playing, made with MilkDrop presets. What it does. The visualizer is on unless you turn it off. While it is off, the other rows on the Visualizer page are greyed out. With it on, the Now Playing menu has a Visualizer item, right under Playback Speed. It opens the visualizer full screen. On iPad, Now Playing in landscape also gets a Visualizer panel. Nothing draws and nothing listens to the music until you open it. You can also add a Visualizer button to the player in Player buttons; that button is only offered while the visualizer is on. The picture follows the sound NaviBeat plays. With the AudioStreaming playback engine it can always hear the song. With the System engine it needs the equalizer on, and the visualizer offers a Turn On Equalizer button when it is off. A flat equalizer is enough. How to change it. Open Settings. Tap Appearance & language. Tap Visualizer. Find Visualizer and change it. On the Mac the switch adds a Visualizer item to the Window menu instead. It opens the visualizer in its own window, and its keyboard shortcut can be changed in Keyboard Shortcuts. Good to know. The visualizer cannot hear the music with Direct Playback on, while another device plays it, or in Lockdown Mode. It says so on screen instead of drawing. The visualizer is not on Apple TV or Apple Watch.
 
 ### Change Preset Automatically
 URL: https://navibeat.app/wiki/change-preset-automatically
