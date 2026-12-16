@@ -433,6 +433,13 @@ Platforms: iPhone, iPad, Mac, Apple TV, Apple Watch
 Default: Off
 Shuffle moves whole albums, so an album inside a playlist plays from its first song to its last before shuffle picks something else. What it does. With this on, songs from one album that sit together in a playlist or any other list play as a block, in the list's order. Shuffle then picks the next block at random. A loose song between albums is a block of one. Pressing Shuffle opens on the first song of a random album, never in the middle of one. Turning shuffle on while a song plays keeps that song playing and lets the rest of its album follow. The same album twice in one playlist, with other songs between, counts as two blocks: the order you set up in the playlist decides. A list that is a single album, such as the Shuffle button on an album page, is shuffled song by song, exactly as with the switch off. Blocks only start to count when the list holds two or more albums. While it is on, it takes the place of Smooth shuffle, and Smart Shuffle waits for the end of an album before it adds a suggestion. The Apple Watch has its own copy of the switch in its Settings, and its Shuffle buttons follow it. Turning it on on the iPhone does not turn it on on the watch. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find Keep albums together when shuffling and change it.
 
+### Remember shuffle
+URL: https://navibeat.app/wiki/remember-shuffle
+Where: Settings > Playback & audio > Quality & streaming > Remember shuffle
+Platforms: iPhone, iPad, Mac, Apple TV
+Default: Off
+Play and a tap on a song leave shuffle the way you set it. What it does. With shuffle on, the song you tap plays first and the rest is shuffled. Off turns shuffle off whenever you start something new. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find Remember shuffle and change it.
+
 ### Smooth shuffle
 URL: https://navibeat.app/wiki/smooth-shuffle
 Where: Settings > Playback & audio > Quality & streaming > Smooth shuffle
@@ -732,12 +739,12 @@ Where: Settings > Appearance & language > Theme & accent > Look & feel
 Platforms: iPhone, iPad, Mac
 Lets artist pages, album pages and Now Playing take the color of the cover. What it does. Pick the background for those pages. How to change it. Open Settings. Tap Appearance & language. Tap Theme & accent. Find Look & feel and change it. Options. OptionWhat it doesDefault. ClassicPages sit on the plain app background. Artwork colorPages take the blurred color of the cover. Good to know. Until you pick one, Filled covers use Artwork color and Squared covers use Classic. Color intensity sets how strong the color is.
 
-### Larger artwork in grids
-URL: https://navibeat.app/wiki/larger-artwork-in-grids
-Where: Settings > Appearance & language > Theme & accent > Larger artwork in grids
+### Artwork size in grids
+URL: https://navibeat.app/wiki/artwork-size-in-grids
+Where: Settings > Appearance & language > Theme & accent > Artwork size in grids
 Platforms: iPhone, iPad, Mac
-Default: Off
-Album, artist and playlist grids show fewer, bigger covers. What it does. Useful on a big screen, or when you browse by cover. How to change it. Open Settings. Tap Appearance & language. Tap Theme & accent. Find Larger artwork in grids and change it.
+Default: Normal
+Choose how big the covers are in album, artist and playlist grids: Smaller, Normal or Larger. What it does. Smaller fits more covers in a row. Normal is the standard size. Larger shows fewer, bigger covers. If you had the old Larger artwork switch on, it stays Larger. How to change it. Open Settings. Tap Appearance & language. Tap Theme & accent. Find Artwork size in grids and change it.
 
 ### Color intensity
 URL: https://navibeat.app/wiki/color-intensity
