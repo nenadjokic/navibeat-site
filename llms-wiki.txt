@@ -225,7 +225,7 @@ URL: https://navibeat.app/wiki/save-names-and-album-info
 Where: Settings > Server & library > Offline library > Save names and album info
 Platforms: iPhone, iPad, Mac
 Default: Off
-Keeps your library's names and album info on this device, for fast browsing. What it does. Browsing gets fast and works without a connection, but songs still need the server or a download to play. Smooth shuffle needs this to finish its first sync. How to change it. Open Settings. Tap Server & library. Tap Offline library. Find Save names and album info and change it.
+Keeps your library's names and album info on this device, for fast browsing. What it does. Browsing gets fast and works without a connection, but songs still need the server or a download to play. Smooth shuffle and Varied shuffle need this to finish their first sync. How to change it. Open Settings. Tap Server & library. Tap Offline library. Find Save names and album info and change it.
 
 ### Save cover art
 URL: https://navibeat.app/wiki/save-cover-art
@@ -297,7 +297,7 @@ URL: https://navibeat.app/wiki/import-listening-history
 Where: Settings > Server & library > Import Listening History
 Platforms: iPhone, iPad, Mac
 Status: In beta: in the TestFlight beta now, coming to the App Store with 1.5.12.
-Brings your plays, liked songs and playlists from Spotify or Last.fm, and your plays from YouTube Music, into your Navidrome, so Home and your mixes know what you listen to from the first day. What it does. Spotify: choose the ZIP from Spotify's Download your data page, or the JSON files inside it. Account data (the past year) and Extended streaming history (your whole account) both work; when both are there, Extended is used. How to get the file, next to the Spotify row, lists the steps and opens Account Privacy. YouTube Music: choose the ZIP from Google Takeout, or the watch-history.json inside it. How to get the file lists the steps: in Takeout tick only YouTube and YouTube Music, keep only history, and set History to JSON, because the default HTML cannot be read. Only YouTube Music songs are imported; plain YouTube videos, and YouTube Music likes and playlists, are left out. The export has no play length, so every song in it counts as one play. Last.fm: when Last.fm is connected, Read history reads your scrobbles and loved tracks. Each play keeps its original date. Spotify and Last.fm plays shorter than 30 seconds, podcasts and episodes are left out. Before adding anything you see how many plays matched your library, and a list of the songs that are not in it. Plays go in through a player of their own whose forwarding to Last.fm and ListenBrainz is turned off first, so nothing is scrobbled twice. That needs a Navidrome server and a password sign-in; without them, liked songs and playlists still import. Liked songs are starred on your server. With Sync favorites with Last.fm on, they also become loved on Last.fm, like any song you star. Running an import again adds only plays that are new. A playlist that already exists is never changed; the new one gets a number after its name. The setup wizard offers it too, on Load your listening history from, the page before the last: each source opens this same screen. Not now moves on, and you can do it later in Settings. Not on Apple TV or Apple Watch, which have no file picker. The plays reach them through your server. How to change it. Open Settings. Tap Server & library. Find Import Listening History and change it.
+Brings your plays, liked songs and playlists from Spotify or Last.fm, and your plays from YouTube Music or ListenBrainz, into your Navidrome, so Home and your mixes know what you listen to from the first day. What it does. Spotify: choose the ZIP from Spotify's Download your data page, or the JSON files inside it. Account data (the past year) and Extended streaming history (your whole account) both work; when both are there, Extended is used. How to get the file, next to the Spotify row, lists the steps and opens Account Privacy. YouTube Music: choose the ZIP from Google Takeout, or the watch-history.json inside it. How to get the file lists the steps: in Takeout tick only YouTube and YouTube Music, keep only history, and set History to JSON, because the default HTML cannot be read. Only YouTube Music songs are imported; plain YouTube videos, and YouTube Music likes and playlists, are left out. The export has no play length, so every song in it counts as one play. Last.fm: when Last.fm is connected, Read history reads your scrobbles and loved tracks. ListenBrainz: type a username and tap Read history. ListenBrainz listens are public, so the username is enough, and the name of a connected ListenBrainz account is filled in for you. Only plays are imported; loved tracks come over through Sync favorites with ListenBrainz in Settings. Each play keeps its original date. Spotify and Last.fm plays shorter than 30 seconds, podcasts and episodes are left out. Before adding anything you see how many plays matched your library, and a list of the songs that are not in it. Plays go in through a player of their own whose forwarding to Last.fm and ListenBrainz is turned off first, so nothing is scrobbled twice. That needs a Navidrome server and a password sign-in; without them, liked songs and playlists still import. Liked songs are starred on your server. With Sync favorites with Last.fm on, they also become loved on Last.fm, like any song you star. Running an import again adds only plays that are new. A playlist that already exists is never changed; the new one gets a number after its name. The setup wizard offers it too, on Load your listening history from, the page before the last: each source opens this same screen. Not now moves on, and you can do it later in Settings. Not on Apple TV or Apple Watch, which have no file picker. The plays reach them through your server. How to change it. Open Settings. Tap Server & library. Find Import Listening History and change it.
 
 ### Pinned Tags
 URL: https://navibeat.app/wiki/pinned-tags-librarydata
@@ -431,7 +431,7 @@ URL: https://navibeat.app/wiki/keep-albums-together-when-shuffling
 Where: Settings > Playback & audio > Quality & streaming > Keep albums together when shuffling
 Platforms: iPhone, iPad, Mac, Apple TV, Apple Watch
 Default: Off
-Shuffle moves whole albums, so an album inside a playlist plays from its first song to its last before shuffle picks something else. What it does. With this on, songs from one album that sit together in a playlist or any other list play as a block, in the list's order. Shuffle then picks the next block at random. A loose song between albums is a block of one. Pressing Shuffle opens on the first song of a random album, never in the middle of one. Turning shuffle on while a song plays keeps that song playing and lets the rest of its album follow. The same album twice in one playlist, with other songs between, counts as two blocks: the order you set up in the playlist decides. A list that is a single album, such as the Shuffle button on an album page, is shuffled song by song, exactly as with the switch off. Blocks only start to count when the list holds two or more albums. While it is on, it takes the place of Smooth shuffle, and Smart Shuffle waits for the end of an album before it adds a suggestion. The Apple Watch has its own copy of the switch in its Settings, and its Shuffle buttons follow it. Turning it on on the iPhone does not turn it on on the watch. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find Keep albums together when shuffling and change it.
+Shuffle moves whole albums, so an album inside a playlist plays from its first song to its last before shuffle picks something else. What it does. With this on, songs from one album that sit together in a playlist or any other list play as a block, in the list's order. Shuffle then picks the next block at random. A loose song between albums is a block of one. Pressing Shuffle opens on the first song of a random album, never in the middle of one. Turning shuffle on while a song plays keeps that song playing and lets the rest of its album follow. The same album twice in one playlist, with other songs between, counts as two blocks: the order you set up in the playlist decides. A list that is a single album, such as the Shuffle button on an album page, is shuffled song by song, exactly as with the switch off. Blocks only start to count when the list holds two or more albums. While it is on, it takes the place of Smooth shuffle and Varied shuffle, and Smart Shuffle waits for the end of an album before it adds a suggestion. The Apple Watch has its own copy of the switch in its Settings, and its Shuffle buttons follow it. Turning it on on the iPhone does not turn it on on the watch. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find Keep albums together when shuffling and change it.
 
 ### Remember shuffle
 URL: https://navibeat.app/wiki/remember-shuffle
@@ -445,7 +445,14 @@ URL: https://navibeat.app/wiki/smooth-shuffle
 Where: Settings > Playback & audio > Quality & streaming > Smooth shuffle
 Platforms: iPhone, iPad, Mac, Apple TV
 Default: Off
-Shuffle picks each next song to fit the one before it, using your tags. What it does. Smooth shuffle looks at a shared genre, a nearby year, tempo and loudness, and avoids the same artist twice in a row when it can. There is still randomness, so the order is different every time. Play on an album or playlist keeps its order. Only Shuffle changes. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find Smooth shuffle and change it. Good to know. It starts working once Save names and album info has finished its first sync (Settings, Server & library, Offline library). Until then Settings says it is not active yet. It uses only the tags your server already has. A missing tag neither helps nor hurts.
+Shuffle picks each next song to fit the one before it, using your tags. What it does. Smooth shuffle looks at a shared genre, a nearby year, tempo and loudness, and avoids the same artist twice in a row when it can. There is still randomness, so the order is different every time. It is the opposite of Varied shuffle, so only one of the two can be on. Turning one on turns the other off. Play on an album or playlist keeps its order. Shuffle uses it, and so does Play when Remember shuffle has left shuffle on. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find Smooth shuffle and change it. Good to know. It starts working once Save names and album info has finished its first sync (Settings, Server & library, Offline library). Until then Settings says it is not active yet. It uses only the tags your server already has. A missing tag neither helps nor hurts.
+
+### Varied shuffle
+URL: https://navibeat.app/wiki/varied-shuffle
+Where: Settings > Playback & audio > Quality & streaming > Varied shuffle
+Platforms: iPhone, iPad, Mac, Apple TV
+Default: Off
+Shuffle picks each next song to be different from the one before it, using your tags. What it does. Varied shuffle looks for another genre, another decade and another tempo, and never plays the same artist twice in a row when it can. There is still randomness, so the order is different every time. It is the opposite of Smooth shuffle, so only one of the two can be on. Turning one on turns the other off. Play on an album or playlist keeps its order. Shuffle uses it, and so does Play when Remember shuffle has left shuffle on. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find Varied shuffle and change it. Good to know. It starts working once Save names and album info has finished its first sync (Settings, Server & library, Offline library). Until then Settings says it is not active yet. It uses only the tags your server already has. A missing tag neither helps nor hurts. With Keep albums together when shuffling on, whole albums shuffle as before and Varied shuffle waits.
 
 ### Group classical works on album pages
 URL: https://navibeat.app/wiki/group-classical-works-on-album-pages
@@ -560,7 +567,14 @@ URL: https://navibeat.app/wiki/show-disc-number
 Where: Settings > Playback & audio > Quality & streaming > Show disc number
 Platforms: iPhone, iPad, Mac, Apple TV
 Default: On
-Shows Disc 1, Disc 2 and so on above each disc on album pages. What it does. Off hides the Disc N label on album pages. A disc with no subtitle then has no header at all. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find Show disc number and change it.
+Shows Disc 1, Disc 2 and so on above each disc on album pages. What it does. Off hides the Disc N label on album pages. A disc with no subtitle then has no header at all, unless Disc covers is on: then the header is the disc's cover alone. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find Show disc number and change it.
+
+### Disc covers
+URL: https://navibeat.app/wiki/disc-covers
+Where: Settings > Playback & audio > Quality & streaming > Disc covers
+Platforms: iPhone, iPad, Mac, Apple TV
+Default: Off
+Shows each disc's own cover beside its header on albums with more than one disc. What it does. A disc with no cover of its own shows the album cover. So does every disc when the server does not send disc covers. With Show disc number off and no disc subtitle, the header is the cover alone. Off, the disc headers look as they always did. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find Disc covers and change it.
 
 ### Show track position
 URL: https://navibeat.app/wiki/show-track-position
@@ -676,7 +690,7 @@ Turns the equalizer on and off. What it does. The equalizer shapes the sound wit
 URL: https://navibeat.app/wiki/presets
 Where: Settings > Playback & audio > Equalizer & effects > Equalizer > Presets
 Platforms: iPhone, iPad, Mac
-Ready-made and saved equalizer curves, one tap to switch. What it does. Open Presets to pick a built-in curve or one you saved. Save keeps your current curve under a name, Reset sets every band back to 0 dB. Copy as text puts the curve on the clipboard so you can share it. Import from text reads a curve someone shared with you. How to change it. Open Settings. Tap Playback & audio. Tap Equalizer & effects. Tap Equalizer. Find Presets and change it.
+Ready-made and saved equalizer curves, one tap to switch. What it does. Open Presets to pick a built-in curve or one you saved. Save keeps your current curve under a name, Reset sets every band back to 0 dB and puts each band back on its standard frequency and width. Copy as text puts the curve on the clipboard so you can share it. Import from text reads a curve someone shared with you. How to change it. Open Settings. Tap Playback & audio. Tap Equalizer & effects. Tap Equalizer. Find Presets and change it.
 
 ### Auto preamp
 URL: https://navibeat.app/wiki/auto-preamp
@@ -1288,7 +1302,8 @@ Sets how fast the lyrics move: Smooth, Fast or Instant. What it does. Smooth: wo
 URL: https://navibeat.app/wiki/text-size-lyrics
 Where: Settings > Appearance & language > Lyrics > Text size
 Platforms: iPhone, iPad, Mac, Apple TV
-Sets the size of the lyrics: Small, Medium or Large. What it does. Small is the size lyrics always had. Medium and Large open the rows up. How to change it. Open Settings. Tap Appearance & language. Tap Lyrics. Find Text size and change it. Good to know. On the Mac, Appearance has its own Text size for the whole app. This one changes the lyrics only.
+Default: Medium
+Sets the size of the lyrics: Small, Medium, Large or Extra Large. What it does. Small is the size lyrics always had. Medium and Large open the rows up, and Extra Large is the biggest, one and a half times Small. How to change it. Open Settings. Tap Appearance & language. Tap Lyrics. Find Text size and change it. Good to know. On the Mac, Appearance has its own Text size for the whole app. This one changes the lyrics only.
 
 ### Active line color
 URL: https://navibeat.app/wiki/active-line-color
@@ -1780,14 +1795,14 @@ URL: https://navibeat.app/wiki/export-settings
 Where: Settings > About > Export settings…
 Platforms: iPhone, iPad, Mac
 Status: In beta: in the TestFlight beta now, coming to the App Store with 1.5.12.
-Saves all your NaviBeat settings to a file, as a backup. What it does. Keep the file somewhere safe, and use Import settings… to restore it later. Servers, accounts and downloads are not part of a backup. How to change it. Open Settings. Tap About. Find Export settings… and change it.
+Saves all your NaviBeat settings to a file, as a backup. What it does. Keep the file somewhere safe, and use Import settings… to restore it later. Servers, accounts and downloads are not part of a backup. Favorite radio stations are not in the file either. They stay on your server. How to change it. Open Settings. Tap About. Find Export settings… and change it.
 
 ### Import settings…
 URL: https://navibeat.app/wiki/import-settings
 Where: Settings > About > Import settings…
 Platforms: iPhone, iPad, Mac
 Status: In beta: in the TestFlight beta now, coming to the App Store with 1.5.12.
-Restores your settings from a backup file. What it does. NaviBeat tells you how many settings the file replaces before it applies them. Quit and reopen NaviBeat afterwards so every setting takes effect. How to change it. Open Settings. Tap About. Find Import settings… and change it. Good to know. A backup from a newer version of NaviBeat needs the app updated first.
+Restores your settings from a backup file. What it does. NaviBeat tells you how many settings the file changes before it applies them. A file this device exported replaces those settings with the ones in the file. A file from another device, or an older file that does not say where it came from, only adds: it changes the settings it carries, and every setting it does not carry stays as it is. Afterwards Undo puts back every setting the file changed. Undo import also shows under Import settings… until you use it, import another file or quit NaviBeat. Quit and reopen NaviBeat afterwards so every setting takes effect. How to change it. Open Settings. Tap About. Find Import settings… and change it. Good to know. A backup from a newer version of NaviBeat needs the app updated first. Favorite radio stations are not part of a backup any more. An older file that has them still imports, and leaves your stations as they are.
 
 ### Troubleshooting
 URL: https://navibeat.app/wiki/troubleshooting
