@@ -28,6 +28,7 @@ Mixes built from your own library, your Last.fm history and ListenBrainz.
 - With Last.fm: Connect Last.fm in Scrobbling & stats. NaviBeat reads your history back: similar songs, albums and artists, listener counts and your top artists. NaviBeat never scrobbles by itself. Your Navidrome forwards your plays to Last.fm when you set that up in Navidrome.
 - With ListenBrainz: Connect ListenBrainz to get your Weekly Jams and Daily Jams on Home, your listen stats and loved songs in sync. It is free, and you can even point it at your own server.
 - Music that never stops: AutoMix adds similar songs when your queue ends, and AutoMix seeds from picks where they come from. Play the artist's next album continues an artist's discography in release order.
+- Choose what Home shows: Customize Home turns the sections of Home on or off and changes their order. On iPhone, iPad and Mac it is the sliders button at the top of Home. On Apple TV, open Settings > Appearance > Customize Home, or hold Select on Home and choose it from the menu.
 
 ### CarPlay
 URL: https://navibeat.app/wiki/guide-carplay
@@ -192,7 +193,7 @@ URL: https://navibeat.app/wiki/add-new-server
 Where: Settings > Server & library > Add new server
 Platforms: iPhone, iPad, Mac, Apple TV
 Apps: This article is about NaviBeat for iPhone, iPad, Mac and Apple TV. This article also applies to NaviBeat for Linux, Windows and Android.
-Connects to a different server. What it does. It asks for a Main address, an optional Home address, and a username and password. Sign in with an API key takes a key in their place, on a server that accepts them. The server you are connected to now is saved first, so the way back is one row in the list. If the address you type is a server you already saved, reached on another address, NaviBeat asks first: Add as its home address keeps one entry with both addresses, Keep as a separate server adds it as its own entry. How to change it. Open Settings. Tap Server & library. Find Add new server and change it.
+Connects to a different server. What it does. It asks for a Main address, an optional Home address, and a username and password. Sign in with an API key takes a key in their place, on a server that accepts them. On iPhone, iPad and Mac, a server that offers sign-in through an identity provider (Navidrome 0.66 or newer with a login plugin) shows a button for it above the username. The server you are connected to now is saved first, so the way back is one row in the list. If the address you type is a server you already saved, reached on another address, NaviBeat asks first: Add as its home address keeps one entry with both addresses, Keep as a separate server adds it as its own entry. How to change it. Open Settings. Tap Server & library. Find Add new server and change it.
 
 ### Artist images
 URL: https://navibeat.app/wiki/artist-images
@@ -547,14 +548,14 @@ Where: Settings > Playback & audio > Quality & streaming > AutoMix
 Platforms: iPhone, iPad, Mac, Apple TV
 Apps: This article is about NaviBeat for iPhone, iPad, Mac and Apple TV. This article also applies to NaviBeat for Linux, Windows and Android.
 Default: Off
-Keeps the music going with similar songs when your queue ends. What it does. When the last song in the queue finishes, AutoMix adds similar songs and keeps playing. Where the similar songs come from is set under AutoMix seeds from. With AutoMix on, AutoMix plays lets you pick something else to add: the same artist, the same genre or random songs. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find AutoMix and change it.
+Keeps the music going with similar songs when your queue ends. What it does. When the last song in the queue finishes, AutoMix adds similar songs and keeps playing. Where the similar songs come from is set under AutoMix seeds from. With AutoMix on, AutoMix plays lets you pick something else to add: the same artist, the same genre or random songs. When you start Radio on an artist page or Start Instant Mix on a song, AutoMix goes on from that artist or song, not from the last song. Up Next then says "Keeps playing like" with the name. Songs it has already played are not added again. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find AutoMix and change it.
 
 ### AutoMix plays
 URL: https://navibeat.app/wiki/automix-plays
 Where: Settings > Playback & audio > Quality & streaming > AutoMix plays
 Platforms: iPhone, iPad, Mac, Apple TV
 Apps: This article is about NaviBeat for iPhone, iPad, Mac and Apple TV. This article also applies to NaviBeat for Linux, Windows and Android.
-What AutoMix adds when your queue ends: similar songs, the same artist, the same genre or random songs. What it does. The row shows only while AutoMix is on. AutoMix looks at the last song in the queue and adds more music from there. If Same artist or Same genre finds nothing, it goes on with similar songs, so the music does not stop. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find AutoMix plays and change it. Options. OptionWhat it doesDefault. Similar songsSongs similar to the last one in the queue. This is what AutoMix has always done.Yes. Same artistMore songs by the artist of the last song, taken from up to three of their albums picked at random. Same genreRandom songs from your library in the genre of the last song. RandomRandom songs from your whole library. Good to know. A song with no genre tag gives Same genre nothing to match, so AutoMix adds similar songs. Where the similar songs come from is set under AutoMix seeds from.
+What AutoMix adds when your queue ends: similar songs, the same artist, the same genre or random songs. What it does. The row shows only while AutoMix is on. AutoMix looks at the last song in the queue and adds more music from there. If Same artist or Same genre finds nothing, it goes on with similar songs, so the music does not stop. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find AutoMix plays and change it. Options. OptionWhat it doesDefault. Similar songsSongs similar to the last one in the queue. This is what AutoMix has always done.Yes. Same artistMore songs by the artist of the last song, taken from up to three of their albums picked at random. Same genreRandom songs from your library in the genre of the last song. RandomRandom songs from your whole library. Good to know. A song with no genre tag gives Same genre nothing to match, so AutoMix adds similar songs. Where the similar songs come from is set under AutoMix seeds from. In a queue started from Radio on an artist page or Start Instant Mix, AutoMix uses that artist or song instead of the last song in the queue. Random ignores it.
 
 ### Fade on pause and play
 URL: https://navibeat.app/wiki/fade-on-pause-and-play
@@ -664,9 +665,9 @@ Shows a line like Track 3 of 11 on Now Playing, in CarPlay and on the Lock Scree
 ### Scrobble after
 URL: https://navibeat.app/wiki/scrobble-after
 Where: Settings > Playback & audio > Quality & streaming > Scrobble after
-Platforms: iPhone, iPad, Mac, Apple TV
-Apps: This article is about NaviBeat for iPhone, iPad, Mac and Apple TV. This article also applies to NaviBeat for Linux, Windows and Android.
-How much of a song has to play before it counts as a listen. What it does. A song counts once the share you pick has played, or after the time you pick, whichever comes first. The share goes from 25% to 90%, the time from 0:30 to 4:00. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find Scrobble after and change it. Options. OptionWhat it doesDefault. Scrobble afterShare of the song.50%. Or afterA fixed time.4:00.
+Platforms: iPhone, iPad, Mac
+Apps: This article is about NaviBeat for iPhone, iPad and Mac. This article also applies to NaviBeat for Linux, Windows and Android.
+How much of a song has to play before it counts as a listen. What it does. A song counts once the share you pick has played, or after the time you pick, whichever comes first. The share goes from 25% to 90%, the time from 0:30 to 4:00. Set Or after to Off and only the share counts. A two-hour radio show at 90% then counts after 108 minutes. Apple Watch follows the choice you make on iPhone when it plays on its own. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find Scrobble after and change it. Options. OptionWhat it doesDefault. Scrobble afterShare of the song.50%. Or afterA fixed time, or Off.4:00.
 
 ### Sleep timer default
 URL: https://navibeat.app/wiki/sleep-timer-default
@@ -1760,7 +1761,7 @@ URL: https://navibeat.app/wiki/automix-seeds-from
 Where: Settings > Scrobbling & stats > AutoMix seeds from
 Platforms: iPhone, iPad, Mac, Apple TV
 Apps: This article is about NaviBeat for iPhone, iPad, Mac and Apple TV. This article also applies to NaviBeat for Linux, Windows and Android.
-Where AutoMix finds the similar songs it adds when your queue ends. How to change it. Open Settings. Tap Scrobbling & stats. Find AutoMix seeds from and change it. Options. OptionWhat it doesDefault. Best availableLast.fm first, ListenBrainz fills in.Yes. Last.fmSimilar songs from Last.fm. ListenBrainzSimilar songs from ListenBrainz. Your serverSimilar songs from your Navidrome. Good to know. If the service you picked is disconnected, Settings says so under the picker.
+Where AutoMix finds the similar songs it adds when your queue ends. How to change it. Open Settings. Tap Scrobbling & stats. Find AutoMix seeds from and change it. Options. OptionWhat it doesDefault. Best availableLast.fm first, ListenBrainz fills in.Yes. Last.fmSimilar songs from Last.fm. ListenBrainzSimilar songs from ListenBrainz. Your serverSimilar songs from your Navidrome. Good to know. If the service you picked is disconnected, Settings says so under the picker. With AutoMix plays on Similar songs, in a queue started from Radio on an artist page or Start Instant Mix, a server with AudioMuse is asked first, whatever you pick here.
 
 ### Show source in shelf titles
 URL: https://navibeat.app/wiki/show-source-in-shelf-titles
