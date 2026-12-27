@@ -1,0 +1,18 @@
+{
+ "file": "show-offline-mode-button.webp",
+ "width": 760,
+ "height": 1651,
+ "alt": "NaviBeat on iPhone, Settings > Appearance & language > Theme & accent > Show Offline Mode Button, with Show Offline Mode Button marked",
+ "caption": "iPhone, Settings > Appearance & language > Theme & accent > Show Offline Mode Button.",
+ "marks": [
+  {
+   "x": 7.73,
+   "y": 47.84,
+   "w": 84.55,
+   "h": 4.15,
+   "label": "Show Offline Mode Button",
+   "text": "Shows or hides the one-tap Offline Mode button in the toolbar."
+  }
+ ],
+ "found": true
+}

@@ -1,0 +1,18 @@
+{
+ "file": "refresh-downloaded-lyrics.webp",
+ "width": 760,
+ "height": 1651,
+ "alt": "NaviBeat on iPhone, Settings > Server & library, with Library sync marked",
+ "caption": "iPhone, Settings > Server & library. Refresh Downloaded Lyrics is inside Library sync.",
+ "marks": [
+  {
+   "x": 4.6,
+   "y": 49.1,
+   "w": 90.8,
+   "h": 5.3,
+   "label": "Library sync",
+   "text": "Open Library sync. Refresh Downloaded Lyrics is on that page."
+  }
+ ],
+ "found": true
+}
