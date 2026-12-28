@@ -665,8 +665,8 @@ Shows a line like Track 3 of 11 on Now Playing, in CarPlay and on the Lock Scree
 ### Scrobble after
 URL: https://navibeat.app/wiki/scrobble-after
 Where: Settings > Playback & audio > Quality & streaming > Scrobble after
-Platforms: iPhone, iPad, Mac
-Apps: This article is about NaviBeat for iPhone, iPad and Mac. This article also applies to NaviBeat for Linux, Windows and Android.
+Platforms: iPhone, iPad, Mac, Apple TV
+Apps: This article is about NaviBeat for iPhone, iPad, Mac and Apple TV. This article also applies to NaviBeat for Linux, Windows and Android.
 How much of a song has to play before it counts as a listen. What it does. A song counts once the share you pick has played, or after the time you pick, whichever comes first. The share goes from 25% to 90%, the time from 0:30 to 4:00. Set Or after to Off and only the share counts. A two-hour radio show at 90% then counts after 108 minutes. Apple Watch follows the choice you make on iPhone when it plays on its own. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find Scrobble after and change it. Options. OptionWhat it doesDefault. Scrobble afterShare of the song.50%. Or afterA fixed time, or Off.4:00.
 
 ### Sleep timer default
@@ -771,7 +771,7 @@ URL: https://navibeat.app/wiki/overlap-tracks
 Where: Settings > Playback & audio > Equalizer & effects > Overlap tracks
 Platforms: iPhone, iPad, Mac, Apple TV
 Apps: This article is about NaviBeat for iPhone, iPad, Mac and Apple TV. This article also applies to NaviBeat for Linux, Windows and Android. There it is in Settings > Playback & audio > Equalizer & effects > Overlap tracks (in the Crossfade card).
-Crossfade: the end of one song fades out while the next one fades in. What it does. Turn on Overlap tracks and pick how long the two songs overlap, from 1 to 12 seconds. It runs on downloaded songs, and on streamed songs once the whole file has arrived. NaviBeat fetches it in the background while the song plays. On a slow connection, or with Low Data Mode on, a song can still end the normal way. How to change it. Open Settings. Tap Playback & audio. Tap Equalizer & effects. Find Overlap tracks and change it. Options. OptionWhat it doesDefault. Overlap tracksTurns crossfade on.Off. Duration1 to 12 seconds.5 seconds. Good to know. Songs played in order from one album are not crossfaded, so the album plays as it was recorded. With Gapless playback off, they are crossfaded too. Songs shorter than three times the overlap, live radio, the last song in the queue and Repeat One play the normal way. Crossfade works with the System (AVPlayer) engine. The AudioStreaming (beta) engine plays songs one after another.
+Crossfade: the end of one song fades out while the next one fades in. What it does. Turn on Overlap tracks and pick how long the two songs overlap, from 1 to 12 seconds. It runs on downloaded songs, and on streamed songs once the whole file has arrived. NaviBeat fetches it in the background while the song plays. On a slow connection, or with Low Data Mode on, a song can still end the normal way. How to change it. Open Settings. Tap Playback & audio. Tap Equalizer & effects. Find Overlap tracks and change it. Options. OptionWhat it doesDefault. Overlap tracksTurns crossfade on.Off. Duration1 to 12 seconds.5 seconds. Good to know. Songs played in order from one album are not crossfaded, so the album plays as it was recorded. With Gapless playback off, they are crossfaded too. Songs shorter than three times the overlap, live radio, the last song in the queue and Repeat One play the normal way. Over AirPlay from an iPhone, iPad or Mac, and in a car, songs play one after another with no overlap. Crossfade works with the System (AVPlayer) engine. The AudioStreaming (beta) engine plays songs one after another.
 
 ### Enabled
 URL: https://navibeat.app/wiki/enabled
