@@ -107,7 +107,7 @@ URL: https://navibeat.app/wiki/server-addresses
 Where: Settings > Server & library > Server addresses
 Platforms: iPhone, iPad, Mac, Apple TV
 Apps: This article is about NaviBeat for iPhone, iPad, Mac and Apple TV. This article also applies to NaviBeat for Linux, Windows and Android.
-Your server's main address, an optional home address, and custom headers. What it does. Main address is your always-reachable address, like a public domain or a tunnel. It is checked with the server when you change it. Home address is an optional LAN address. On Wi-Fi, NaviBeat uses it automatically whenever it can reach it. On cellular it always uses the main address. Custom HTTP headers are sent with every request. Use them for Cloudflare Access, Authelia or basic-auth in front of Navidrome. How to change it. Open Settings. Tap Server & library. Find Server addresses and change it. Good to know. Settings shows Home network or Primary, so you can see which one is in use.
+Your server's main address, an optional home address, and custom headers. What it does. Main address is your always-reachable address, like a public domain or a tunnel. It is checked with the server when you change it. Home address is an optional LAN address. On Wi-Fi, NaviBeat uses it automatically whenever it can reach it. On cellular it always uses the main address. Custom HTTP headers are sent with every request to the main address, and never to the home address. Use them for Cloudflare Access, Authelia or basic-auth in front of Navidrome. Your Apple Watch gets them from your iPhone. How to change it. Open Settings. Tap Server & library. Find Server addresses and change it. Good to know. Settings shows Home network or Primary, so you can see which one is in use.
 
 ### Import client certificate (mTLS)
 URL: https://navibeat.app/wiki/import-client-certificate-mtls
@@ -662,6 +662,15 @@ Apps: This article is about NaviBeat for iPhone, iPad, Mac and Apple TV. This ar
 Default: Off
 Shows a line like Track 3 of 11 on Now Playing, in CarPlay and on the Lock Screen. What it does. The line sits under the album on Now Playing, and after the album name in CarPlay and on the Lock Screen. When you are not playing one whole album, it counts your queue instead and says so. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find Show track position and change it.
 
+### Show current lyric line
+URL: https://navibeat.app/wiki/show-current-lyric-line
+Where: Settings > Playback & audio > Quality & streaming > Show current lyric line
+Platforms: iPhone, iPad, Mac, Apple TV, Apple Watch
+Apps: This article is about NaviBeat for iPhone, iPad, Mac, Apple TV and Apple Watch.
+Status: In beta: in the TestFlight beta now, coming to the App Store with 1.6.1.
+Default: Off
+Shows the line being sung under the song title on Now Playing. What it does. For a song with synced lyrics, the line being sung stands under the title and changes with the music. It is one line; a long one is cut at the end. A mix whose synced lyrics are its tracklist shows the track that is playing. The place for the line is kept for the whole song, so nothing moves when the line changes. It is blank before the first line and during an empty one. A song without synced lyrics, and radio, look the same as with the switch off. On Apple Watch the line takes the place of the artist, and the switch is in the watch's own Settings. The line is not shown in CarPlay or on the Lock Screen. How to change it. Open Settings. Tap Playback & audio. Tap Quality & streaming. Find Show current lyric line and change it.
+
 ### Scrobble after
 URL: https://navibeat.app/wiki/scrobble-after
 Where: Settings > Playback & audio > Quality & streaming > Scrobble after
@@ -1051,6 +1060,15 @@ Apps: This article is about NaviBeat for Mac. This article also applies to NaviB
 Status: In beta: in the TestFlight beta now, coming to the App Store with 1.6.1.
 Default: Off
 Makes the Mini Player's Back to the Main Window button open Now Playing as well. What it does. Click the arrows button at the top left of the Mini Player's artwork, and the main window comes back with Now Playing open. Off, the main window comes back as you left it. How to change it. Open Settings. Click Appearance & language. Click Theme & accent. Find Back to the Main Window opens Now Playing and change it. Good to know. Show Album and Show Artist in the Mini Player's menus still open the album or the artist page, not Now Playing.
+
+### Cover in the bottom bar opens Now Playing
+URL: https://navibeat.app/wiki/cover-in-the-bottom-bar-opens-now-playing
+Where: Settings > Appearance & language > Theme & accent > Cover in the bottom bar opens Now Playing
+Platforms: Mac
+Apps: This article is about NaviBeat for Mac.
+Status: In beta: in the TestFlight beta now, coming to the App Store with 1.6.1.
+Default: Off
+Makes a click on the cover in the Mac's bottom bar open Now Playing instead of the Mini Player. What it does. Click the cover in the bottom bar to open Now Playing instead of the Mini Player. It works for songs and for radio stations. Off, the click opens the Mini Player. How to change it. Open Settings. Click Appearance & language. Click Theme & accent. Find Cover in the bottom bar opens Now Playing and change it. Good to know. The Mini Player stays in the Window menu, as Toggle Mini Player, and on its shortcut. The title, the artist and the album in the bottom bar keep their own clicks.
 
 ### Text size
 URL: https://navibeat.app/wiki/text-size
@@ -1533,7 +1551,7 @@ Where: Settings > Appearance & language > Visualizer > Change Preset Automatical
 Platforms: iPhone, iPad, Mac
 Apps: This article is about NaviBeat for iPhone, iPad and Mac. This article also applies to NaviBeat for Linux, Windows and Android. There it is in Settings > Appearance & language > Visualizer > Change Preset Automatically.
 Default: On
-Moves the visualizer on to another preset by itself, every so often. What it does. With this on, the visualizer shows a new preset after the time set in Every. While it runs, the visualizer shows a small Auto label with the seconds. The Lock Preset button in the visualizer holds the preset that is showing. The automatic change waits until you unlock it, and the label then reads Locked. Turn it off to keep one preset until you change it yourself. Every is greyed out while it is off. How to change it. Open Settings. Tap Appearance & language. Tap Visualizer. Find Change Preset Automatically and change it. Good to know. It needs at least two presets to have anything to change to. This row is greyed out until Visualizer is on.
+Moves the visualizer on to another preset by itself, every so often. What it does. With this on, the visualizer shows a new preset after the time set in Every. While it runs, the visualizer shows a small Auto label with the seconds. The Lock Preset button in the visualizer holds the preset that is showing. The automatic change waits until you unlock it, and the label then reads Locked. The lock stays on when you close the visualizer and open it again. Turn it off to keep one preset until you change it yourself. Every is greyed out while it is off. How to change it. Open Settings. Tap Appearance & language. Tap Visualizer. Find Change Preset Automatically and change it. Good to know. It needs at least two presets to have anything to change to. This row is greyed out until Visualizer is on.
 
 ### Every
 URL: https://navibeat.app/wiki/every
@@ -1949,9 +1967,9 @@ URL: https://navibeat.app/wiki/playlists-marked-for-offline
 Where: Settings > Downloads & storage > Playlists marked for offline
 Platforms: iPhone, iPad, Mac
 Apps: This article is about NaviBeat for iPhone, iPad and Mac. This article also applies to NaviBeat for Linux, Windows and Android.
-Status: In beta: letting go of a playlist that was deleted on the server is in the TestFlight beta now, coming to the App Store with 1.6.1.
+Status: In beta: letting go of a playlist that was deleted on the server, and the check while NaviBeat is closed, are in the TestFlight beta now, coming to the App Store with 1.6.1.
 Default: On
-Playlists you mirror or download keep following the server on their own. What it does. A playlist set to Mirror Offline, or downloaded, is checked when NaviBeat starts: songs added on the server are downloaded, and a mirrored playlist also lets go of songs that left it. A playlist that was deleted on the server leaves the downloads list too, with this setting on or off; its songs stay on the device. Turn this off to stop that automatic check. Opening a playlist still brings it up to date. How to change it. Open Settings. Tap Downloads & storage. Find Playlists marked for offline and change it.
+Playlists you mirror or download keep following the server on their own. What it does. A playlist set to Mirror Offline, or downloaded, is checked when NaviBeat starts: songs added on the server are downloaded, and a mirrored playlist also lets go of songs that left it. A playlist that was deleted on the server leaves the downloads list too, with this setting on or off; its songs stay on the device. On iPhone and iPad the same check can also run while NaviBeat is closed, when the device is charging and connected. iOS picks the moment, so it may not happen every night. Turn this off to stop that automatic check. Opening a playlist still brings it up to date. How to change it. Open Settings. Tap Downloads & storage. Find Playlists marked for offline and change it.
 
 ### Cache size limit
 URL: https://navibeat.app/wiki/cache-size-limit
@@ -2011,6 +2029,15 @@ Where: Settings > Downloads & storage > Library folder on this Mac
 Platforms: Mac
 Apps: This article is about NaviBeat for Mac. This article also applies to NaviBeat for Linux and Windows. On Linux and Windows it is in Settings > Downloads & storage > Library folder on this computer.
 Tells NaviBeat where your server's music is on this Mac, so Show in Finder works for songs you have not downloaded. What it does. Pick the folder that holds the same music your server reads, for example a mounted network share. Show in Finder on a song then opens the file there. The row shows the folder you picked. It appears once a server is paired. How to change it. Open Settings. Click Downloads & storage. Find Library folder on this Mac and change it.
+
+### Animated covers from this folder
+URL: https://navibeat.app/wiki/animated-covers-from-this-folder
+Where: Settings > Downloads & storage > Animated covers from this folder
+Platforms: Mac
+Apps: This article is about NaviBeat for Mac.
+Status: In beta: in the TestFlight beta now, coming to the App Store with 1.6.1.
+Default: Off
+Plays animated covers from the library folder on this Mac, so NaviBeat keeps no copy of them. What it does. An animated cover can be a large file. With this on, when the same file is in the library folder you picked, NaviBeat plays it from there and stores no copy of it, in any size. A cover that is not in the folder comes from your server, as before. So does every cover while the folder is not connected, for example a network share that is not mounted. Covers that do not move are not changed by this. Covers of music you downloaded are still kept, so they show offline. How to change it. Open Settings. Click Downloads & storage. Find Animated covers from this folder and change it. Good to know. The switch shows once a library folder is picked. NaviBeat looks in the song's own folder, and one level up when the album has a folder per disc. It reads GIF, WebP and PNG files. The first time a cover is shown, NaviBeat compares it with the file in the folder. Copies stored earlier are removed once they match.
 
 ### Download folder
 URL: https://navibeat.app/wiki/download-folder
